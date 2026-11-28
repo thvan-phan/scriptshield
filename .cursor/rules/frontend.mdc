@@ -1,0 +1,40 @@
+---
+description: Quy tắc frontend ScriptShield (React + rule engine)
+globs: src/**
+alwaysApply: false
+---
+
+# Frontend — ScriptShield
+
+## Kiến trúc
+
+- UI: `src/App.jsx` + `styles.css`
+- Scoring: `src/lib/rules.js` → `analyzeText(text, signalsConfig, actionsConfig)`
+- Nội dung / trọng số: **chỉ** từ `data/*.json` (import hoặc fetch) — không hardcode case/keyword trong JSX
+
+## Khi sửa rules.js
+
+- Giữ contract return: `score`, `level`, `label`, `reasons`, `actions`, `hits`, `disclaimer`
+- Chuẩn hóa text: lowercase + bỏ dấu (đã có `normalize`)
+- Cap score ≤ 100; ngưỡng lấy từ `signalsConfig.thresholds`
+
+## UI — hướng 3 màn (xem docs/spec.md)
+
+1. **Soi** — chat và/hoặc URL; case mẫu; điểm + nhãn + disclaimer STK  
+2. **Chi tiết điểm** — breakdown hits (id, keyword, weight); ngưỡng 40/70  
+3. **Trợ lý hành động** — 3 actions; copy tin từ chối; Chậm – Gọi – Giữ rút gọn; “đã lỡ thì…”; LLM explain khi có  
+
+Optional: tab Nguồn (`data/sources.json`) — chỉ title + link, không full bài báo.
+
+URL: phát hiện/regex trong `rules.js` hoặc keyword trong signals — **không fetch/crawl** trang.
+
+## LLM (sau này)
+
+- Gọi Bedrock/Groq ở lớp riêng (API/helper), không nhét key vào frontend public nếu có backend
+- Rule score vẫn là nguồn điểm chính; LLM lỗi → vẫn hiện rule
+
+## Cấm
+
+- Commit `.env` / secret  
+- AgentCore full / family D/E / clone Lá Chắn Số  
+- Đổi format JSON `data/` mà không cập nhật `docs/spec.md` + báo Toán KT
