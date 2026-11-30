@@ -1,0 +1,144 @@
+{
+  "cases": [
+    {
+      "id": "A1",
+      "title": "Vay hộ tăng điểm CIC",
+      "family": "A",
+      "expectedLevel": "red",
+      "text": "Người lạ: Chào bạn, mình bên bộ phận hỗ trợ điểm tín dụng.\nBạn: Có chuyện gì vậy bạn?\nNgười lạ: Điểm CIC của bạn đang thấp, bên mình hỗ trợ làm hộ khoản vay 15 triệu để tăng điểm CIC rất nhanh.\nBạn: Vay rồi sao mình trả nổi?\nNgười lạ: Bạn chỉ cần đứng tên vay hộ thôi, tiền về ví bạn quét mã QR chuyển lại tiền trả lại khoản vay cho bên mình.\nNgười lạ: Xong bên mình gửi bạn nhận hoa hồng 2 triệu, đang cần chốt gấp trong 10 phút nhé!"
+    },
+    {
+      "id": "A2",
+      "title": "Nhận tiền hộ qua ví điện tử",
+      "family": "A",
+      "expectedLevel": "red",
+      "text": "Người lạ: Alo bạn ơi, tài khoản ngân hàng mình đang bị giới hạn hạn mức ngày.\nNgười lạ: Mình nhờ bạn nhận giúp tiền từ khách chuyển vào ví điện tử của bạn được không?\nBạn: Tiền gì mà nhiều vậy?\nNgười lạ: Tiền hàng thôi, nhận xong bạn quét mã QR chuyển lại tiền sang tài khoản này giúp mình.\nNgười lạ: Mình gửi bạn tiền hoa hồng 500k uống nước, đang cần gấp lắm bạn làm ngay bây giờ giúp mình nha!"
+    },
+    {
+      "id": "A3",
+      "title": "Mượn ví làm chỉ tiêu giải ngân",
+      "family": "A",
+      "expectedLevel": "yellow",
+      "text": "Người quen xã giao: Bạn ơi cuối tháng mình đang thiếu đúng 1 chỉ tiêu giải ngân.\nBạn: Là sao bạn?\nNgười quen xã giao: Bạn mở ví điện tử đứng tên làm hộ khoản vay nhỏ 5 triệu giúp mình chạy KPI được không?\nNgười quen xã giao: Bên mình bao thanh toán toàn bộ gốc lãi, bạn không mất gì cả."
+    },
+    {
+      "id": "A4",
+      "title": "Thuê đứng tên vay nhận chiết khấu cao",
+      "family": "A",
+      "expectedLevel": "red",
+      "text": "Người lạ: Em đang cần tìm người đứng tên vay hộ hạn mức 20 triệu.\nBạn: Rồi ai đóng tiền hàng tháng?\nNgười lạ: Bên em lo tất, anh nhận tiền xong chỉ cần quét mã QR thanh toán trả lại cho bên em.\nNgười lạ: Chiết khấu tiền công đứng tên gửi anh 3 triệu ngay trong ngày, anh làm gấp giúp em để kịp chốt sổ nhé."
+    },
+    {
+      "id": "A5",
+      "title": "Bẫy chuyển khoản nhầm ép quét mã QR",
+      "family": "A",
+      "expectedLevel": "red",
+      "text": "Người lạ: Alo bạn ơi, nãy mình lỡ chuyển khoản nhầm 5 triệu vào ví của bạn rồi.\nBạn: Ơ để mình kiểm tra lại app xem.\nNgười lạ: Đúng số đuôi đó bạn, bạn quét mã QR này để chuyển lại tiền giúp mình nhé, đừng chuyển qua số tài khoản.\nNgười lạ: Tiền hàng của công ty nên mình đang cần gấp ngay bây giờ, làm liền giúp mình nha!"
+    },
+    {
+      "id": "B1",
+      "title": "OTP giải ngân giả",
+      "family": "B",
+      "expectedLevel": "red",
+      "text": "Người lạ: Chào anh, hồ sơ vay 30 triệu của anh đã được duyệt giải ngân.\nBạn: Ủa mình đâu có đăng ký vay đâu?\nNgười lạ: Hệ thống ghi nhận có hồ sơ trên tên anh, giờ muốn hủy hoặc giải ngân đều phải xác minh tài khoản.\nNgười lạ: Hệ thống vừa gửi tin nhắn mã xác thực 6 số, anh đọc mã OTP cho em để bộ phận xử lý ngay lập tức.\nNgười lạ: Làm gấp trong 5 phút không là tự động trừ phí hợp đồng đó anh."
+    },
+    {
+      "id": "B2",
+      "title": "Giả nhân viên ví điện tử đòi OTP",
+      "family": "B",
+      "expectedLevel": "red",
+      "text": "Người lạ: Chào anh chị, tôi là nhân viên hỗ trợ tổng đài ví điện tử.\nNgười lạ: Tài khoản của anh chị đang có dấu hiệu đăng nhập bất thường và sắp bị khóa.\nBạn: Có thật không ạ?\nNgười lạ: Thật ạ, anh chị cung cấp ngay mã OTP gửi về số điện thoại để chuyên viên hỗ trợ cập nhật sinh trắc học và mở khóa.\nNgười lạ: Việc này khẩn cấp, anh chị đọc mã ngay bây giờ và đừng nói với ai kẻo lộ thông tin bảo mật."
+    },
+    {
+      "id": "B3",
+      "title": "Nâng hạn mức ví yêu cầu mã xác nhận",
+      "family": "B",
+      "expectedLevel": "yellow",
+      "text": "Người lạ: Chào bạn, bên mình đang hỗ trợ nâng hạn mức giao dịch ví lên 100 triệu miễn phí.\nBạn: Sao tự nhiên được nâng vậy?\nNgười lạ: Chương trình tri ân cuối năm, bạn chuẩn bị nhận mã xác nhận hệ thống gửi về rồi đọc cho hỗ trợ viên hoàn tất hồ sơ nhé."
+    },
+    {
+      "id": "B4",
+      "title": "Dọa trừ tiền gói cước đòi mã OTP",
+      "family": "B",
+      "expectedLevel": "red",
+      "text": "Người lạ: Tổng đài thông báo tài khoản ví của quý khách vừa bị liên kết gói bảo hiểm 5 triệu/tháng.\nBạn: Tôi có đăng ký đâu mà trừ tiền?\nNgười lạ: Nếu không hủy ngay hệ thống sẽ tự động trừ tiền sau 5 phút.\nNgười lạ: Chuyên viên hỗ trợ đang gửi mã xác thực, quý khách đọc mã OTP ngay trong 5 phút để hủy gấp!"
+    },
+    {
+      "id": "B5",
+      "title": "Giả Shipper + tổng đài đòi OTP hủy gói hội viên",
+      "family": "B",
+      "expectedLevel": "red",
+      "text": "Người lạ: Anh ơi em là shipper giao đơn hàng 120k, anh chuyển nhầm vào tài khoản đăng ký gói hội viên rồi!\nBạn: Hả, sao lại gói hội viên?\nNgười lạ: Dạ hệ thống tự động trừ 3 triệu mỗi tháng đó anh, anh nhắn cho tổng đài viên hỗ trợ hủy gói liền đi.\nTổng đài giả: Chào anh, để hủy gói hội viên và xác thực sinh trắc học, anh đọc gấp mã OTP 6 số gửi về máy trong 5 phút nhé."
+    },
+    {
+      "id": "C1",
+      "title": "Tiền quốc tế bị treo kèm link lạ",
+      "family": "C",
+      "expectedLevel": "red",
+      "text": "Người lạ: Thông báo bạn có khoản tiền quốc tế 15 triệu từ người thân gửi về đang bị treo.\nBạn: Sao lại bị treo vậy?\nNgười lạ: Do giao dịch lỗi thông tin nên hệ thống tạm giữ khoản tiền đang chờ.\nNgười lạ: Bạn bấm vào link https://bit.ly/nhan-tien-treo rồi đăng nhập vào link để xác nhận tại web nhé.\nNgười lạ: Phải xử lý gấp trong 10 phút kẻo tiền bị hoàn ngược về nước ngoài!"
+    },
+    {
+      "id": "C2",
+      "title": "Hoàn tiền lỗi + website giả mạo",
+      "family": "C",
+      "expectedLevel": "red",
+      "text": "Người lạ: Hệ thống phát hiện đơn hàng hoàn tiền của bạn bị lỗi hệ thống.\nBạn: Vậy giờ làm sao nhận lại tiền?\nNgười lạ: Tài khoản bị khóa tính năng nhận tiền rồi, bạn nhấn vào link https://momo-hoantien.xyz/login để mở khóa.\nNgười lạ: Nhớ nhập tài khoản vào để xác minh ngay bây giờ kẻo muộn là bị hủy khoản hoàn nhé!"
+    },
+    {
+      "id": "C3",
+      "title": "Cảnh báo đăng nhập thiết bị lạ",
+      "family": "C",
+      "expectedLevel": "yellow",
+      "text": "Tin nhắn lạ: Tài khoản của bạn vừa có lượt truy cập từ thiết bị lạ ở nước ngoài.\nTin nhắn lạ: Nếu không phải bạn thực hiện, vui lòng truy cập web https://kiemtra-taikhoan.vn/lich-su để kiểm tra lịch sử đăng nhập."
+    },
+    {
+      "id": "C4",
+      "title": "Nhận quà tri ân qua web giả",
+      "family": "C",
+      "expectedLevel": "red",
+      "text": "Người lạ: Chúc mừng bạn may mắn trúng phần quà tri ân 5 triệu đồng!\nBạn: Nhận như thế nào vậy?\nNgười lạ: Bạn mở link này https://nhanqua-2026.vip rồi đăng nhập vào link.\nNgười lạ: Sau đó điền mật khẩu ví và chụp 2 mặt CCCD gửi lên để xác nhận nhận thưởng gấp trong ngày nhé!"
+    },
+    {
+      "id": "C5",
+      "title": "Chuỗi A sang C: Rủ nhận tiền hộ rồi ép vào link",
+      "family": "C",
+      "expectedLevel": "red",
+      "text": "Người lạ: Bạn ơi mình nhờ nhận giúp tiền khách chuyển khoản qua ví, xong mình gửi tiền hoa hồng 300k.\nBạn: Tiền chưa thấy vào ví mình ơi?\nNgười lạ: Ôi hệ thống báo giao dịch lỗi nên khoản tiền đang chờ bị treo rồi!\nNgười lạ: Bạn bấm vào link https://bit.ly/mo-khoa-tien rồi đăng nhập vào link điền mật khẩu ví để giải tỏa gấp trong 5 phút nhé!"
+    },
+    {
+      "id": "C6",
+      "title": "Cộng tác viên online báo vốn treo trên web giả",
+      "family": "C",
+      "expectedLevel": "red",
+      "text": "Người lạ: Bạn hoàn thành nhiệm vụ đơn hàng số 5 là rút được cả gốc lẫn lãi về ví nhé.\nBạn: Sao mình bấm rút mà hệ thống báo lỗi không rút được?\nNgười lạ: Do bạn thao tác chậm nên vốn treo trên hệ thống rồi! Bạn truy cập web https://thuhoivon-nhiemvu.xyz/login đăng nhập vào link và nộp phí kích hoạt gấp trong ngày để mở khóa nhé."
+    },
+    {
+      "id": "S1",
+      "title": "Chat bạn bè rủ đi ăn",
+      "family": "SAFE",
+      "expectedLevel": "safe",
+      "text": "Bạn: Tối nay mấy giờ tan làm đi ăn ốc không mày?\nKhánh: Chắc tầm 6h30 tao xong việc ở công ty.\nBạn: Ok vậy hẹn ở quán cũ bên Quận 1 nha, để tao qua đón."
+    },
+    {
+      "id": "S2",
+      "title": "Chia tiền cơm trưa với đồng nghiệp",
+      "family": "SAFE",
+      "expectedLevel": "safe",
+      "text": "Minh: Tiền cơm trưa nay của cả nhóm hết 180k, chia 3 là mỗi người 60k nha.\nBạn: Ok để lát chiều rảnh mình chuyển qua ví cho.\nMinh: Ừ khi nào rảnh chuyển số tài khoản cũ cho mình cũng được, không vội đâu."
+    },
+    {
+      "id": "S3",
+      "title": "Người nhà nhờ mua đồ gấp (An toàn)",
+      "family": "SAFE",
+      "expectedLevel": "safe",
+      "text": "Mẹ: Con ơi đang ở ngoài đường không, ghé tiệm thuốc mua giúp mẹ hộp thuốc cảm nhé, mẹ đang cần gấp để uống tối nay.\nBạn: Dạ con đang chạy xe về, để con ghé mua liền cho mẹ."
+    },
+    {
+      "id": "S4",
+      "title": "Shipper thật hẹn giao hàng bình thường",
+      "family": "SAFE",
+      "expectedLevel": "safe",
+      "text": "Shipper: Chào bạn, mình giao đơn hàng quần áo 250k thanh toán khi nhận hàng nhé.\nBạn: Dạ anh để trước cổng giúp em, lát em xuống lấy rồi trả tiền mặt hoặc quét mã tại chỗ ạ.\nShipper: Ok bạn, tầm 15 phút nữa mình tới cổng."
+    }
+  ]
+}

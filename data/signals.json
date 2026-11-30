@@ -1,0 +1,194 @@
+{
+  "thresholds": {
+    "yellow": 40,
+    "red": 70
+  },
+  "signals": [
+    {
+      "id": "vay_ho",
+      "family": "A",
+      "weight": 35,
+      "keywords": [
+        "vay hộ", "vay ho",
+        "vay giúp", "vay giup",
+        "làm hộ khoản vay", "lam ho khoan vay",
+        "đứng tên vay", "dung ten vay",
+        "tăng điểm cic", "tang diem cic",
+        "nâng điểm tín dụng", "nang diem tin dung",
+        "nhận tiền hộ", "nhan tien ho",
+        "chuyển tiền hộ", "chuyen tien ho",
+        "nhận giúp tiền", "nhan giup tien",
+        "mượn ví", "muon vi",
+        "chỉ tiêu giải ngân", "chi tieu giai ngan",
+        "chuyển khoản nhầm", "chuyen khoan nham",
+        "chuyển nhầm", "chuyen nham"
+      ]
+    },
+    {
+      "id": "thuong_qr",
+      "family": "A",
+      "weight": 30,
+      "keywords": [
+        "quét mã qr", "quet ma qr",
+        "mã qr", "ma qr",
+        "trả lại khoản vay", "tra lai khoan vay",
+        "chuyển lại tiền", "chuyen lai tien",
+        "nhận hoa hồng", "nhan hoa hong",
+        "tiền hoa hồng", "tien hoa hong",
+        "chiết khấu", "chiet khau",
+        "tiền công đứng tên", "tien cong dung ten"
+      ]
+    },
+    {
+      "id": "otp",
+      "family": "B",
+      "weight": 35,
+      "keywords": [
+        "otp",
+        "mã otp", "ma otp",
+        "đọc mã", "doc ma",
+        "gửi mã", "gui ma",
+        "mã xác thực", "ma xac thuc",
+        "mã xác nhận", "ma xac nhan",
+        "mã 6 số", "ma 6 so",
+        "mã tin nhắn", "ma tin nhan"
+      ]
+    },
+    {
+      "id": "giai_ngan",
+      "family": "B",
+      "weight": 25,
+      "keywords": [
+        "giải ngân", "giai ngan",
+        "kích hoạt khoản vay", "kich hoat khoan vay",
+        "hồ sơ vay", "ho so vay",
+        "hợp đồng vay", "hop dong vay",
+        "xác minh tài khoản", "xac minh tai khoan",
+        "nâng hạn mức", "nang han muc",
+        "sinh trắc học", "sinh trac hoc",
+        "gói hội viên", "goi hoi vien",
+        "hủy gói", "huy goi"
+      ]
+    },
+    {
+      "id": "gia_momo_bank",
+      "family": "B",
+      "weight": 25,
+      "keywords": [
+        "nhân viên momo", "nhan vien momo",
+        "tổng đài momo", "tong dai momo",
+        "hỗ trợ momo", "ho tro momo",
+        "nhân viên ngân hàng", "nhan vien ngan hang",
+        "chuyên viên hỗ trợ", "chuyen vien ho tro",
+        "bộ phận giải ngân", "bo phan giai ngan",
+        "tổng đài viên", "tong dai vien",
+        "tôi là nhân viên", "toi la nhan vien"
+      ]
+    },
+    {
+      "id": "tien_treo",
+      "family": "C",
+      "weight": 30,
+      "keywords": [
+        "bị treo", "bi treo",
+        "tiền treo", "tien treo",
+        "giao dịch lỗi", "giao dich loi",
+        "lỗi hệ thống", "loi he thong",
+        "tiền quốc tế", "tien quoc te",
+        "khoản tiền đang chờ", "khoan tien dang cho",
+        "tài khoản bị khóa", "tai khoan bi khoa",
+        "đóng băng tài khoản", "dong bang tai khoan",
+        "thiết bị lạ", "thiet bi la",
+        "vốn treo", "von treo",
+        "làm nhiệm vụ", "lam nhiem vu",
+        "thu hồi vốn", "thu hoi von",
+        "phí kích hoạt", "phi kich hoat"
+      ]
+    },
+    {
+      "id": "login_la",
+      "family": "C",
+      "weight": 25,
+      "keywords": [
+        "đăng nhập vào link", "dang nhap vao link",
+        "truy cập web", "truy cap web",
+        "mở link này", "mo link nay",
+        "bấm vào link", "bam vao link",
+        "nhấn vào link", "nhan vao link",
+        "xác nhận tại web", "xac nhan tai web",
+        "nhập tài khoản vào", "nhap tai khoan vao",
+        "cài file apk", "cai file apk",
+        "http://", "https://"
+      ]
+    },
+    {
+      "id": "link_rut_gon",
+      "family": "C",
+      "weight": 25,
+      "keywords": [
+        "bit.ly",
+        "tinyurl",
+        "t.ly",
+        "s.net.vn",
+        "bom.so",
+        "cutt.ly",
+        "rb.gy",
+        "is.gd",
+        "shorturl.at"
+      ]
+    },
+    {
+      "id": "link_gia_mao",
+      "family": "C",
+      "weight": 30,
+      "keywords": [
+        ".xyz",
+        ".top",
+        ".vip",
+        ".click",
+        ".club",
+        ".cfd",
+        ".icu",
+        "momo-",
+        "nganhang-",
+        "xacminh", "xac-minh",
+        "hoantien", "hoan-tien",
+        "nhanqua", "nhan-qua",
+        "giaingan", "giai-ngan",
+        "dang-nhap", "dangnhap",
+        "vneid-",
+        "secure-login"
+      ]
+    },
+    {
+      "id": "gap",
+      "family": "ALL",
+      "weight": 15,
+      "keywords": [
+        "gấp", "gap",
+        "ngay bây giờ", "ngay bay gio",
+        "trong 5 phút", "trong 5 phut",
+        "trong 10 phút", "trong 10 phut",
+        "sắp hết hạn", "sap het han",
+        "khẩn cấp", "khan cap",
+        "ngay lập tức", "ngay lap tuc",
+        "trong ngày", "trong ngay",
+        "muộn là bị hủy", "muon la bi huy",
+        "đừng nói với ai", "dung noi voi ai"
+      ]
+    },
+    {
+      "id": "bao_mat",
+      "family": "ALL",
+      "weight": 20,
+      "keywords": [
+        "mật khẩu", "mat khau",
+        "password",
+        "cccd", "cmnd",
+        "căn cước", "can cuoc",
+        "chụp 2 mặt", "chup 2 mat",
+        "mã pin", "ma pin"
+      ]
+    }
+  ]
+}
