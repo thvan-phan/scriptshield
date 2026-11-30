@@ -15,6 +15,7 @@
         "đứng tên vay", "dung ten vay",
         "tăng điểm cic", "tang diem cic",
         "nâng điểm tín dụng", "nang diem tin dung",
+        "xóa nợ xấu", "xoa no xau",
         "nhận tiền hộ", "nhan tien ho",
         "chuyển tiền hộ", "chuyen tien ho",
         "nhận giúp tiền", "nhan giup tien",
@@ -50,6 +51,8 @@
         "gửi mã", "gui ma",
         "mã xác thực", "ma xac thuc",
         "mã xác nhận", "ma xac nhan",
+        "mã xác minh", "ma xac minh",
+        "mã giao dịch", "ma giao dich",
         "mã 6 số", "ma 6 so",
         "mã tin nhắn", "ma tin nhan"
       ]
@@ -66,8 +69,10 @@
         "xác minh tài khoản", "xac minh tai khoan",
         "nâng hạn mức", "nang han muc",
         "sinh trắc học", "sinh trac hoc",
+        "cập nhật sinh trắc", "cap nhat sinh trac",
         "gói hội viên", "goi hoi vien",
-        "hủy gói", "huy goi"
+        "hủy gói", "huy goi",
+        "mở khóa ví", "mo khoa vi"
       ]
     },
     {
@@ -82,7 +87,10 @@
         "chuyên viên hỗ trợ", "chuyen vien ho tro",
         "bộ phận giải ngân", "bo phan giai ngan",
         "tổng đài viên", "tong dai vien",
-        "tôi là nhân viên", "toi la nhan vien"
+        "tôi là nhân viên", "toi la nhan vien",
+        "nhân viên cskh", "nhan vien cskh",
+        "nv cskh",
+        "chăm sóc khách hàng", "cham soc khach hang"
       ]
     },
     {
@@ -102,7 +110,8 @@
         "vốn treo", "von treo",
         "làm nhiệm vụ", "lam nhiem vu",
         "thu hồi vốn", "thu hoi von",
-        "phí kích hoạt", "phi kich hoat"
+        "phí kích hoạt", "phi kich hoat",
+        "việc nhẹ lương cao", "viec nhe luong cao"
       ]
     },
     {
@@ -111,10 +120,13 @@
       "weight": 25,
       "keywords": [
         "đăng nhập vào link", "dang nhap vao link",
+        "đăng nhập link", "dang nhap link",
         "truy cập web", "truy cap web",
         "mở link này", "mo link nay",
         "bấm vào link", "bam vao link",
+        "bấm link", "bam link",
         "nhấn vào link", "nhan vao link",
+        "vào link", "vao link",
         "xác nhận tại web", "xac nhan tai web",
         "nhập tài khoản vào", "nhap tai khoan vao",
         "cài file apk", "cai file apk",
@@ -134,7 +146,9 @@
         "cutt.ly",
         "rb.gy",
         "is.gd",
-        "shorturl.at"
+        "shorturl.at",
+        "ngrok",
+        "trycloudflare"
       ]
     },
     {
@@ -149,6 +163,10 @@
         ".club",
         ".cfd",
         ".icu",
+        ".cc",
+        ".site",
+        ".online",
+        ".shop",
         "momo-",
         "nganhang-",
         "xacminh", "xac-minh",
@@ -157,6 +175,7 @@
         "giaingan", "giai-ngan",
         "dang-nhap", "dangnhap",
         "vneid-",
+        "dichvucong-",
         "secure-login"
       ]
     },
@@ -167,14 +186,16 @@
       "keywords": [
         "gấp", "gap",
         "ngay bây giờ", "ngay bay gio",
-        "trong 5 phút", "trong 5 phut",
-        "trong 10 phút", "trong 10 phut",
+        "trong 5 phút", "trong 5 phut", "trong 5p",
+        "trong 10 phút", "trong 10 phut", "trong 10p",
         "sắp hết hạn", "sap het han",
         "khẩn cấp", "khan cap",
         "ngay lập tức", "ngay lap tuc",
         "trong ngày", "trong ngay",
         "muộn là bị hủy", "muon la bi huy",
-        "đừng nói với ai", "dung noi voi ai"
+        "đừng nói với ai", "dung noi voi ai",
+        "đừng báo ai", "dung bao ai",
+        "giữ bí mật", "giu bi mat"
       ]
     },
     {
@@ -183,6 +204,8 @@
       "weight": 20,
       "keywords": [
         "mật khẩu", "mat khau",
+        "mk ví", "mk vi",
+        "pass ví", "pass vi",
         "password",
         "cccd", "cmnd",
         "căn cước", "can cuoc",
