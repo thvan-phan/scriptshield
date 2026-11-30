@@ -1,0 +1,25 @@
+{
+  "disclaimer": "Lưu ý quan trọng: Số tài khoản (STK) nhận tiền vẫn có thể hiển thị 'sạch' vì kẻ lừa đảo thường dùng tài khoản mượn, mua lại hoặc chưa từng bị tố giác. Đừng chỉ tin vào STK — hãy soi kỹ kịch bản hội thoại!",
+  "actions": {
+    "A": [
+      "Tuyệt đối không đứng tên vay tiền hộ hoặc nhận/chuyển tiền qua mã QR cho người lạ dù được hứa hẹn hoa hồng.",
+      "Nếu đã lỡ cung cấp giấy tờ cá nhân, hãy kiểm tra ngay lịch sử tín dụng trên cổng CIC chính thức của Ngân hàng Nhà nước.",
+      "Chặn liên lạc ngay lập tức và giữ lại toàn bộ ảnh chụp màn hình tin nhắn làm bằng chứng."
+    ],
+    "B": [
+      "Không bao giờ cung cấp mã OTP, mã xác thực SMS hay mã PIN cho bất kỳ ai, kể cả người tự xưng là nhân viên ví điện tử hoặc ngân hàng.",
+      "Nhân viên ngân hàng và ví điện tử thật không bao giờ yêu cầu khách hàng đọc mã OTP qua điện thoại hay tin nhắn.",
+      "Nếu đã lỡ đọc mã OTP, hãy lập tức đổi mật khẩu trên ứng dụng chính thức và gọi ngay tổng đài ngân hàng/ví để khóa tài khoản khẩn cấp."
+    ],
+    "C": [
+      "Không bấm vào các đường link lạ (link rút gọn bit.ly, tinyurl hoặc tên miền .xyz, .top, .vip) được gửi qua tin nhắn.",
+      "Tuyệt đối không nhập tài khoản, mật khẩu, mã PIN hay chụp CCCD trên các trang web ngoài ứng dụng chính thức.",
+      "Nếu đã lỡ bấm link và đăng nhập, hãy ngắt mạng thiết bị, đổi mật khẩu ví/ngân hàng từ một máy khác và báo ngay cho tổng đài hỗ trợ."
+    ],
+    "SAFE": [
+      "Đoạn hội thoại hiện tại chưa phát hiện dấu hiệu lừa đảo nguy hiểm phổ biến.",
+      "Vẫn nên duy trì thói quen kiểm tra đúng tên người nhận và số tiền trước khi bấm xác nhận chuyển khoản.",
+      "Luôn giữ nguyên tắc không chia sẻ mật khẩu và mã OTP cho bất kỳ ai trong mọi tình huống."
+    ]
+  }
+}
