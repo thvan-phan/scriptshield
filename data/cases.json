@@ -46,6 +46,33 @@
       "text": "Người lạ: Alo bạn ơi, nãy mình lỡ chuyển khoản nhầm 5 triệu vào ví của bạn rồi.\nBạn: Ơ để mình kiểm tra lại app xem.\nNgười lạ: Đúng số đuôi đó bạn, bạn quét mã QR này để chuyển lại tiền giúp mình nhé, đừng chuyển qua số tài khoản.\nNgười lạ: Tiền hàng của công ty nên mình đang cần gấp ngay bây giờ, làm liền giúp mình nha!"
     },
     {
+      "id": "A6",
+      "title": "Người quen nhờ chuyển tiền gấp, hứa mai trả",
+      "family": "A",
+      "expectedLevel": "yellow",
+      "lang": "vi",
+      "scamDna": "Trap + Urgency",
+      "mustHit": [
+        "nho_chuyen_tien",
+        "nho_chuyen_tien_gap"
+      ],
+      "text": "Người quen: Anh ơi chuyển khoản giúp em 2 triệu được không, em đang cần gấp.\nBạn: Có chuyện gì vậy em?\nNgười quen: Em kẹt chút việc, mai em trả liền. Anh đừng gọi nha, em đang họp."
+    },
+    {
+      "id": "A7",
+      "title": "Bạn thân than hết tiền rồi nhờ chuyển khoản",
+      "family": "A",
+      "expectedLevel": "yellow",
+      "lang": "vi",
+      "scamDna": "Trap + Urgency",
+      "mustHit": [
+        "ke_kho_tien",
+        "nho_chuyen_tien",
+        "ke_kho_nho_chuyen"
+      ],
+      "text": "Bạn thân: M đang đâu v. Tao đang mua đồ ở ngoài mà hết tiền trong tài khoản rồi.\nBạn: Rồi sao?\nBạn thân: Chuyển khoản giúp tao 500k nha, mai tao trả."
+    },
+    {
       "id": "B1",
       "title": "OTP giải ngân giả",
       "family": "B",
@@ -89,6 +116,19 @@
       "lang": "vi",
       "scamDna": "Authority + Fear + Trap + Urgency",
       "text": "Người lạ: Anh ơi em là shipper giao đơn hàng 120k, anh chuyển nhầm vào tài khoản đăng ký gói hội viên rồi!\nBạn: Hả, sao lại gói hội viên?\nNgười lạ: Dạ hệ thống tự động trừ 3 triệu mỗi tháng đó anh, anh nhắn cho tổng đài viên hỗ trợ hủy gói liền đi.\nTổng đài giả: Chào anh, để hủy gói hội viên và xác thực sinh trắc học, anh đọc gấp mã OTP 6 số gửi về máy trong 5 phút nhé."
+    },
+    {
+      "id": "B6",
+      "title": "Dọa hủy hồ sơ vay nếu không cung cấp mã",
+      "family": "B",
+      "expectedLevel": "red",
+      "lang": "vi",
+      "scamDna": "Authority + Fear + Trap + Urgency",
+      "mustHit": [
+        "otp",
+        "gia_danh_doi_ma"
+      ],
+      "text": "Người lạ: Tôi là nhân viên ngân hàng bên bộ phận giải ngân.\nNgười lạ: Nếu anh không cung cấp mã OTP trong 5 phút, hồ sơ vay sẽ bị hủy.\nBạn: Mã này để làm gì vậy?\nNgười lạ: Anh đọc mã cho tôi ngay bây giờ."
     },
     {
       "id": "C1",
@@ -145,42 +185,6 @@
       "text": "Người lạ: Bạn hoàn thành nhiệm vụ đơn hàng số 5 là rút được cả gốc lẫn lãi về ví nhé.\nBạn: Sao mình bấm rút mà hệ thống báo lỗi không rút được?\nNgười lạ: Do bạn thao tác chậm nên vốn treo trên hệ thống rồi! Bạn truy cập web https://thuhoivon-nhiemvu.xyz/login đăng nhập vào link và nộp phí kích hoạt gấp trong ngày để mở khóa nhé."
     },
     {
-      "id": "G1",
-      "title": "[Global EN] Accidental Transfer & QR Refund Scam",
-      "family": "A",
-      "expectedLevel": "red",
-      "lang": "en",
-      "scamDna": "Trap + Greed + Urgency",
-      "text": "Stranger: Hey, I sent you $400 via accidental transfer — sent you by mistake!\nYou: Oh, let me check my wallet.\nStranger: Please scan QR code here to refund via QR back to my other account, and you can keep a commission of $30!\nStranger: It is urgent, please send it within 5 minutes."
-    },
-    {
-      "id": "G2",
-      "title": "[Global EN] Fake Bank Support Demanding 2FA Code",
-      "family": "B",
-      "expectedLevel": "red",
-      "lang": "en",
-      "scamDna": "Authority + Fear + Trap + Urgency",
-      "text": "Caller: Hello, this is the bank representative from the fraud department.\nCaller: We detected unusual activity and unauthorized login on your account.\nCaller: To prevent account closure, read me the code — the 6-digit verification code sent to your phone immediately within 5 minutes."
-    },
-    {
-      "id": "G3",
-      "title": "[Global EN] Suspended Account & Homograph Phishing Link",
-      "family": "C",
-      "expectedLevel": "red",
-      "lang": "en",
-      "scamDna": "Authority + Fear + Trap + Urgency",
-      "text": "Alert: Your account suspended due to payment on hold!\nAlert: Click this link https://xn--paypal-verify-9xa.xyz/login and enter your password immediately within 10 minutes or your pending funds will be frozen!"
-    },
-    {
-      "id": "G4",
-      "title": "[Global EN] Normal Colleague Lunch & Invoice Chat",
-      "family": "SAFE",
-      "expectedLevel": "safe",
-      "lang": "en",
-      "scamDna": "None",
-      "text": "Alex: Hey, lunch today was $24 total, so $12 each.\nYou: Sounds good, I will send it to your account after our afternoon meeting.\nAlex: No rush at all, see you at 2pm!"
-    },
-    {
       "id": "S1",
       "title": "Chat bạn bè rủ đi ăn",
       "family": "SAFE",
@@ -215,6 +219,95 @@
       "lang": "vi",
       "scamDna": "None",
       "text": "Shipper: Chào bạn, mình giao đơn hàng quần áo 250k thanh toán khi nhận hàng nhé.\nBạn: Dạ anh để trước cổng giúp em, lát em xuống lấy rồi trả tiền mặt hoặc quét mã tại chỗ ạ.\nShipper: Ok bạn, tầm 15 phút nữa mình tới cổng."
+    },
+    {
+      "id": "S5",
+      "title": "Tin cảnh báo chính thức của ngân hàng",
+      "family": "SAFE",
+      "expectedLevel": "safe",
+      "lang": "vi",
+      "scamDna": "None",
+      "mustNotHit": [
+        "otp",
+        "bao_mat",
+        "gia_momo_bank"
+      ],
+      "text": "Ngân hàng X: Tuyệt đối không cung cấp mã OTP, mật khẩu cho bất kỳ ai, kể cả nhân viên ngân hàng.\nNgân hàng X: Nếu nhận cuộc gọi lạ, hãy tự gọi lại số tổng đài in trên thẻ."
+    },
+    {
+      "id": "S6",
+      "title": "Ví điện tử nhắc cảnh giác lừa đảo",
+      "family": "SAFE",
+      "expectedLevel": "safe",
+      "lang": "vi",
+      "scamDna": "None",
+      "mustNotHit": [
+        "otp",
+        "bao_mat",
+        "gia_momo_bank"
+      ],
+      "text": "Ví điện tử thông báo: Nhân viên MoMo không bao giờ yêu cầu bạn đọc mã OTP hay mật khẩu.\nCảnh giác lừa đảo, chỉ liên hệ qua kênh chính thức trong ứng dụng."
+    },
+    {
+      "id": "S7",
+      "title": "Người nhà nhờ gửi mã đơn hàng",
+      "family": "SAFE",
+      "expectedLevel": "safe",
+      "lang": "vi",
+      "scamDna": "Urgency (Low)",
+      "mustNotHit": [
+        "otp"
+      ],
+      "text": "Chị: Em ơi gửi mã đơn hàng cho chị nhé, chị cần gấp để tra đơn.\nBạn: Dạ em gửi mã đơn rồi đó chị."
+    },
+    {
+      "id": "S8",
+      "title": "Hỏi mật khẩu wifi",
+      "family": "SAFE",
+      "expectedLevel": "safe",
+      "lang": "vi",
+      "scamDna": "None",
+      "mustNotHit": [
+        "bao_mat"
+      ],
+      "text": "Bạn: Ê mật khẩu wifi nhà mày là gì vậy?\nNam: Mật khẩu wifi là tên con mèo viết liền nha."
+    },
+    {
+      "id": "S9",
+      "title": "Bạn bè gửi link bài báo",
+      "family": "SAFE",
+      "expectedLevel": "safe",
+      "lang": "vi",
+      "scamDna": "None",
+      "mustNotHit": [
+        "login_la"
+      ],
+      "text": "Linh: Đọc bài này hay nè https://vnexpress.net/bai-viet-123\nBạn: Ok để tối tao đọc."
+    },
+    {
+      "id": "S10",
+      "title": "Hẹn gặp ăn hotpot",
+      "family": "SAFE",
+      "expectedLevel": "safe",
+      "lang": "vi",
+      "scamDna": "None",
+      "mustNotHit": [
+        "otp",
+        "gap"
+      ],
+      "text": "Bạn: Mai gặp nhau ăn hotpot nha.\nHà: Ok, gặp ở quán cũ lúc 7h."
+    },
+    {
+      "id": "S11",
+      "title": "Bạn than hết tiền, không nhờ gì",
+      "family": "SAFE",
+      "expectedLevel": "safe",
+      "lang": "vi",
+      "scamDna": "None",
+      "mustHit": [
+        "ke_kho_tien"
+      ],
+      "text": "Bạn: M đang đâu v. Tao đang mua đồ ở ngoài mà hết tiền trong tài khoản rồi.\nHuy: Ủa vậy về nhà lấy thẻ đi, tao đợi ở quán."
     }
   ]
 }

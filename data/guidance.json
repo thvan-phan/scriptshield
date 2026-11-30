@@ -1,0 +1,122 @@
+{
+  "version": "1.0",
+  "insight": {
+    "title": "STK sạch ≠ kịch bản sạch",
+    "body": "Một số tài khoản nhận tiền chưa bị báo cáo vẫn có thể nằm trong kịch bản lừa đảo. Vì vậy, ngoài việc kiểm tra số tài khoản, hãy xem cả cách đối phương dẫn dắt: tạo gấp gáp, hứa lợi nhuận cao, xin mã xác thực hoặc yêu cầu chuyển tiền trước.",
+    "compare": [
+      {
+        "label": "Chỉ kiểm tra STK",
+        "text": "Chỉ cảnh báo khi số tài khoản đã bị nhiều người báo cáo. Tài khoản mới hoặc tài khoản mượn có thể chưa bị gắn cờ."
+      },
+      {
+        "label": "Kiểm tra kịch bản",
+        "text": "Nhìn vào lời lẽ và yêu cầu trong tin nhắn, nên phát hiện được dấu hiệu ngay cả khi STK chưa có tiền sử xấu."
+      }
+    ]
+  },
+  "families": {
+    "title": "Ba nhóm kịch bản ScriptShield theo dõi",
+    "intro": "Sau khi soi, hệ thống gắn nhãn A, B hoặc C theo kiểu bẫy phổ biến nhất trong đoạn tin — không phải mã bí mật.",
+    "items": [
+      {
+        "code": "A",
+        "name": "Lợi ích tiền / uy tín",
+        "text": "Bẫy : dụ vay giúp người khác hoặc vay để “làm đẹp” điểm tín dụng rồi quét QR / chuyển lại."
+      },
+      {
+        "code": "B",
+        "name": "Giả danh quyền lực",
+        "text": "Bẫy: Tự xưng ngân hàng hoặc ví điện tử, đòi đọc hay gửi mã xác thực để “giải ngân”."
+      },
+      {
+        "code": "C",
+        "name": " Tình huống khẩn gây hoảng / kênh giả",
+        "text": "Bẫy: tiền bị treo -> hoàn tiền lỗi -> gửi link lạ để đăng nhập hoặc “gỡ giao dịch”."
+      }
+    ]
+  },
+  "threeK": [
+    {
+      "key": "1",
+      "title": "Chậm",
+      "text": "Chậm lại khi bị giục chuyển tiền, đưa mã hoặc bấm link. Càng gấp càng nên dừng vài phút, dù người nhắn nghe rất quen."
+    },
+    {
+      "key": "2",
+      "title": "Gọi",
+      "text": "Gọi lại cho người thân hoặc tổng đài chính thức bằng số bạn đã lưu sẵn, không dùng số hoặc link do người nhắn gửi."
+    },
+    {
+      "key": "3",
+      "title": "Giữ",
+      "text": "Giữ kín mã OTP và mật khẩu, không chia sẻ cho bất kỳ ai, kể cả người tự xưng là nhân viên ví hay ngân hàng."
+    }
+  ],
+  "refusal": {
+    "A": [
+      "Cảm ơn bạn đã nhắn. Mình không chuyển tiền hay nhận việc theo cách này. Nếu đây là cơ hội thật, mình sẽ tự tìm hiểu qua kênh chính thức rồi liên hệ lại.",
+      "Mình đang cẩn thận với các lời mời kiếm tiền cần nạp tiền trước. Mình xin phép dừng ở đây và sẽ không chuyển thêm khoản nào."
+    ],
+    "B": [
+      "Mình sẽ không chia sẻ mã xác thực hay thông tin tài khoản qua tin nhắn. Nếu cần hỗ trợ, mình sẽ tự gọi tổng đài chính thức theo số in trên thẻ hoặc trong ứng dụng.",
+      "Cảm ơn bạn đã báo. Mình xin xác minh lại trực tiếp với ngân hàng hoặc ví điện tử của mình trước khi làm theo bất kỳ hướng dẫn nào."
+    ],
+    "C": [
+      "Mình không bấm vào đường link được gửi qua tin nhắn. Nếu cần đăng nhập hay cập nhật thông tin, mình sẽ tự mở ứng dụng chính thức.",
+      "Mình chưa thể làm theo yêu cầu này. Bạn vui lòng cho biết kênh liên hệ chính thức để mình tự kiểm tra lại."
+    ],
+    "SAFE": [
+      "Cảm ơn bạn đã nhắn. Mình muốn tự kiểm tra thêm bằng kênh chính thức trước khi chuyển tiền hoặc cung cấp thông tin. Mình sẽ phản hồi sau."
+    ]
+  },
+  "emergency": {
+    "steps": [
+      "Gọi ngay tổng đài chính thức của ngân hàng hoặc ví điện tử (số in trên thẻ hoặc trong ứng dụng) để khóa tạm tài khoản, thẻ và báo giao dịch nghi ngờ.",
+      "Đổi mật khẩu và mã PIN ở mọi ứng dụng liên quan, rồi đăng xuất khỏi các thiết bị lạ nếu có tùy chọn này.",
+      "Không bấm thêm link và không cung cấp thêm mã nào. Chụp lại tin nhắn, số tài khoản nhận và biên lai chuyển tiền để làm bằng chứng.",
+      "Trình báo với công an phường, xã gần nhất hoặc qua cổng tiếp nhận chính thức, và nhờ người thân hỗ trợ nếu bạn đang hoảng."
+    ],
+    "note": "Nội dung này chỉ là gợi ý các bước khẩn cấp, không thay tư vấn pháp lý. Hãy làm theo hướng dẫn của ngân hàng và cơ quan chức năng."
+  },
+  "faq": [
+    {
+      "q": "ScriptShield có lưu đoạn chat tôi dán vào không?",
+      "a": "Không. Nội dung được phân tích ngay trên trình duyệt của bạn, không gửi đi đâu và không lưu vào bộ nhớ trình duyệt. Tải lại trang là nội dung biến mất."
+    },
+    {
+      "q": "Dán link vào đây có mở trang đó không?",
+      "a": "Không. Công cụ chỉ đọc chuỗi ký tự của đường link để tìm dấu hiệu đáng ngờ, không truy cập hay tải trang. Bạn vẫn nên tránh tự bấm vào link lạ."
+    },
+    {
+      "q": "Tôi đã lỡ đưa mã OTP thì làm gì?",
+      "a": "Gọi ngay tổng đài chính thức của ngân hàng hoặc ví điện tử để khóa tạm tài khoản, đổi mật khẩu và mã PIN, rồi lưu lại bằng chứng và trình báo cơ quan chức năng. Xem thêm khối \"Nếu đã lỡ\" ở bước Việc nên làm."
+    },
+    {
+      "q": "Điểm rủi ro có chắc chắn là lừa đảo không?",
+      "a": "Không. Điểm chỉ cho biết đoạn tin có bao nhiêu dấu hiệu quen thuộc của kịch bản lừa đảo. Điểm thấp không có nghĩa là an toàn tuyệt đối, hãy luôn kiểm chứng qua kênh chính thức."
+    },
+    {
+      "q": "Vì sao chỉ cảnh báo số tài khoản là chưa đủ?",
+      "a": "Tài khoản mới hoặc tài khoản mượn thường chưa có báo cáo nào. Kịch bản trong tin nhắn là thứ ít thay đổi hơn, nên kiểm tra cả hai sẽ đáng tin hơn."
+    },
+    {
+      "q": "Đây có phải ứng dụng chính thức của MoMo không?",
+      "a": "Không. Đây là bản demo cho MoMo Tech Contest 2026, không phải ứng dụng MoMo và không thay thế cảnh báo của nhà cung cấp dịch vụ."
+    },
+    {
+      "q": "Nhãn A, B, C trên kết quả nghĩa là gì?",
+      "a": "Đó là ba nhóm kịch bản: A — vay hộ / tăng điểm tín dụng; B — đòi OTP hoặc giả nhân viên; C — tiền treo / link đăng nhập giả. Xem thêm khối “Ba nhóm kịch bản” trên trang chủ."
+    }
+  ],
+  "linkCheck": {
+    "note": "ScriptShield chỉ soi dấu hiệu trong chữ của đường dẫn (tên miền lạ, link rút gọn, trang đăng nhập giả). Hệ thống không mở link và không tra cơ sở dữ liệu link độc, nên điểm thấp không có nghĩa link an toàn.",
+    "tip": "Mẹo: dán cả đoạn tin nhắn chứa link ở tab “Dán đoạn chat” để soi được kịch bản đi kèm.",
+    "lookup": [
+      {
+        "label": "Tra cứu thêm tại chongluadao.vn",
+        "url": "https://chongluadao.vn"
+      }
+    ]
+  },
+  "safeWatch": "Điểm thấp chỉ có nghĩa là chưa thấy đủ dấu hiệu. Nếu người này nhờ chuyển tiền, đưa mã hoặc gửi link, hãy dán cả đoạn hội thoại và soi lại."
+}

@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "reviewNote": "TOÁN KT: mọi URL dưới đây là nguồn dự kiến, chưa được kiểm tra. Mở từng link, xác nhận còn truy cập được và đúng nội dung trước khi nộp. Mục nào có note bắt đầu bằng [CẦN KIỂM TRA] thì chưa được xác nhận.",
+  "sources": [
+    {
+      "family": "A",
+      "title": "Không gian mạng quốc gia: cảnh báo lừa đảo trực tuyến",
+      "url": "https://khonggianmang.vn",
+      "note": "[CẦN KIỂM TRA] Cổng thông tin an toàn thông tin quốc gia, có tin cảnh báo các chiêu lừa liên quan khoản vay và tín dụng."
+    },
+    {
+      "family": "A",
+      "title": "Trung tâm Thông tin tín dụng Quốc gia (CIC)",
+      "url": "https://cic.gov.vn",
+      "note": "[CẦN KIỂM TRA] Nơi tra cứu thông tin tín dụng chính thống, không có dịch vụ nào cam kết tăng điểm CIC."
+    },
+    {
+      "family": "B",
+      "title": "Ngân hàng Nhà nước Việt Nam: thông tin và khuyến cáo",
+      "url": "https://www.sbv.gov.vn",
+      "note": "[CẦN KIỂM TRA] Trang chính thức của cơ quan quản lý ngân hàng, nơi đăng khuyến cáo về giả mạo nhân viên ngân hàng và lộ mã OTP."
+    },
+    {
+      "family": "B",
+      "title": "Cục An toàn thông tin: cảnh báo giả mạo thương hiệu",
+      "url": "https://ais.gov.vn",
+      "note": "[CẦN KIỂM TRA] Cơ quan nhà nước về an toàn thông tin, có hướng dẫn nhận diện cuộc gọi và tin nhắn giả mạo."
+    },
+    {
+      "family": "C",
+      "title": "Không gian mạng quốc gia: tin tức cảnh báo",
+      "url": "https://khonggianmang.vn/tin-tuc",
+      "note": "[CẦN KIỂM TRA] Đường dẫn chuyên mục này là phỏng đoán, có thể không tồn tại. Nội dung dự kiến: cảnh báo link giả mạo và chiêu giao dịch treo cần đăng nhập lại."
+    },
+    {
+      "family": "C",
+      "title": "Chống lừa đảo: tra cứu và báo cáo trang web, số điện thoại lừa đảo",
+      "url": "https://tinnhiemmang.vn",
+      "note": "[CẦN KIỂM TRA] Hệ thống tra cứu mức tín nhiệm của website và số điện thoại, dùng để kiểm tra link lạ."
+    },
+    {
+      "family": "ALL",
+      "title": "Cổng dịch vụ công Bộ Công an: tố giác tội phạm",
+      "url": "https://dichvucong.bocongan.gov.vn",
+      "note": "[CẦN KIỂM TRA] Kênh chính thức để trình báo khi đã bị lừa, đi kèm hướng dẫn tới công an địa phương."
+    }
+  ]
+}
