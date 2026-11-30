@@ -3,11 +3,19 @@
     "yellow": 40,
     "red": 70
   },
+  "psychologyAxes": [
+    { "id": "urgency", "label": "Urgency / Áp lực thời gian" },
+    { "id": "authority", "label": "Authority / Giả danh quyền lực" },
+    { "id": "greed", "label": "Greed / Mồi nhử hoa hồng & quà" },
+    { "id": "fear", "label": "Fear / Đe dọa khóa & mất tiền" },
+    { "id": "trap", "label": "Trap / Bẫy OTP, QR & link độc" }
+  ],
   "signals": [
     {
       "id": "vay_ho",
       "family": "A",
       "weight": 35,
+      "psychologyAxis": "trap",
       "keywords": [
         "vay hộ", "vay ho",
         "vay giúp", "vay giup",
@@ -22,13 +30,20 @@
         "mượn ví", "muon vi",
         "chỉ tiêu giải ngân", "chi tieu giai ngan",
         "chuyển khoản nhầm", "chuyen khoan nham",
-        "chuyển nhầm", "chuyen nham"
+        "chuyển nhầm", "chuyen nham",
+        "accidental transfer",
+        "sent you by mistake",
+        "money mule",
+        "loan on my behalf",
+        "boost credit score",
+        "wire transfer back"
       ]
     },
     {
       "id": "thuong_qr",
       "family": "A",
       "weight": 30,
+      "psychologyAxis": "greed",
       "keywords": [
         "quét mã qr", "quet ma qr",
         "mã qr", "ma qr",
@@ -37,13 +52,19 @@
         "nhận hoa hồng", "nhan hoa hong",
         "tiền hoa hồng", "tien hoa hong",
         "chiết khấu", "chiet khau",
-        "tiền công đứng tên", "tien cong dung ten"
+        "tiền công đứng tên", "tien cong dung ten",
+        "keep a commission",
+        "keep the rest",
+        "scan qr code",
+        "refund via qr",
+        "gift card"
       ]
     },
     {
       "id": "otp",
       "family": "B",
       "weight": 35,
+      "psychologyAxis": "trap",
       "keywords": [
         "otp",
         "mã otp", "ma otp",
@@ -54,13 +75,20 @@
         "mã xác minh", "ma xac minh",
         "mã giao dịch", "ma giao dich",
         "mã 6 số", "ma 6 so",
-        "mã tin nhắn", "ma tin nhan"
+        "mã tin nhắn", "ma tin nhan",
+        "one-time password",
+        "2fa code",
+        "verification code",
+        "security code",
+        "6-digit code",
+        "read me the code"
       ]
     },
     {
       "id": "giai_ngan",
       "family": "B",
       "weight": 25,
+      "psychologyAxis": "fear",
       "keywords": [
         "giải ngân", "giai ngan",
         "kích hoạt khoản vay", "kich hoat khoan vay",
@@ -72,13 +100,19 @@
         "cập nhật sinh trắc", "cap nhat sinh trac",
         "gói hội viên", "goi hoi vien",
         "hủy gói", "huy goi",
-        "mở khóa ví", "mo khoa vi"
+        "mở khóa ví", "mo khoa vi",
+        "unauthorized login",
+        "unusual activity",
+        "verify your identity",
+        "prevent account closure",
+        "cancel subscription"
       ]
     },
     {
       "id": "gia_momo_bank",
       "family": "B",
       "weight": 25,
+      "psychologyAxis": "authority",
       "keywords": [
         "nhân viên momo", "nhan vien momo",
         "tổng đài momo", "tong dai momo",
@@ -90,13 +124,20 @@
         "tôi là nhân viên", "toi la nhan vien",
         "nhân viên cskh", "nhan vien cskh",
         "nv cskh",
-        "chăm sóc khách hàng", "cham soc khach hang"
+        "chăm sóc khách hàng", "cham soc khach hang",
+        "fraud department",
+        "security team",
+        "customer support",
+        "bank representative",
+        "irs agent",
+        "tax officer"
       ]
     },
     {
       "id": "tien_treo",
       "family": "C",
       "weight": 30,
+      "psychologyAxis": "fear",
       "keywords": [
         "bị treo", "bi treo",
         "tiền treo", "tien treo",
@@ -111,13 +152,20 @@
         "làm nhiệm vụ", "lam nhiem vu",
         "thu hồi vốn", "thu hoi von",
         "phí kích hoạt", "phi kich hoat",
-        "việc nhẹ lương cao", "viec nhe luong cao"
+        "việc nhẹ lương cao", "viec nhe luong cao",
+        "account suspended",
+        "account frozen",
+        "pending funds",
+        "payment on hold",
+        "unrecognized device",
+        "claim your refund"
       ]
     },
     {
       "id": "login_la",
       "family": "C",
       "weight": 25,
+      "psychologyAxis": "trap",
       "keywords": [
         "đăng nhập vào link", "dang nhap vao link",
         "đăng nhập link", "dang nhap link",
@@ -130,6 +178,9 @@
         "xác nhận tại web", "xac nhan tai web",
         "nhập tài khoản vào", "nhap tai khoan vao",
         "cài file apk", "cai file apk",
+        "click this link",
+        "verify at link",
+        "log in here",
         "http://", "https://"
       ]
     },
@@ -137,6 +188,7 @@
       "id": "link_rut_gon",
       "family": "C",
       "weight": 25,
+      "psychologyAxis": "trap",
       "keywords": [
         "bit.ly",
         "tinyurl",
@@ -155,6 +207,7 @@
       "id": "link_gia_mao",
       "family": "C",
       "weight": 30,
+      "psychologyAxis": "authority",
       "keywords": [
         ".xyz",
         ".top",
@@ -167,8 +220,12 @@
         ".site",
         ".online",
         ".shop",
+        "xn--",
         "momo-",
         "nganhang-",
+        "paypal-",
+        "binance-",
+        "apple-verify",
         "xacminh", "xac-minh",
         "hoantien", "hoan-tien",
         "nhanqua", "nhan-qua",
@@ -176,13 +233,15 @@
         "dang-nhap", "dangnhap",
         "vneid-",
         "dichvucong-",
-        "secure-login"
+        "secure-login",
+        "verify-account"
       ]
     },
     {
       "id": "gap",
       "family": "ALL",
       "weight": 15,
+      "psychologyAxis": "urgency",
       "keywords": [
         "gấp", "gap",
         "ngay bây giờ", "ngay bay gio",
@@ -195,13 +254,20 @@
         "muộn là bị hủy", "muon la bi huy",
         "đừng nói với ai", "dung noi voi ai",
         "đừng báo ai", "dung bao ai",
-        "giữ bí mật", "giu bi mat"
+        "giữ bí mật", "giu bi mat",
+        "urgent",
+        "immediately",
+        "within 5 minutes",
+        "within 10 minutes",
+        "expires soon",
+        "do not tell anyone"
       ]
     },
     {
       "id": "bao_mat",
       "family": "ALL",
       "weight": 20,
+      "psychologyAxis": "trap",
       "keywords": [
         "mật khẩu", "mat khau",
         "mk ví", "mk vi",
@@ -210,7 +276,11 @@
         "cccd", "cmnd",
         "căn cước", "can cuoc",
         "chụp 2 mặt", "chup 2 mat",
-        "mã pin", "ma pin"
+        "mã pin", "ma pin",
+        "seed phrase",
+        "recovery phrase",
+        "pin code",
+        "social security"
       ]
     }
   ]
