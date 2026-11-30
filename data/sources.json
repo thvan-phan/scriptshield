@@ -1,48 +1,96 @@
 {
-  "version": "1.0",
-  "reviewNote": "TOÁN KT: mọi URL dưới đây là nguồn dự kiến, chưa được kiểm tra. Mở từng link, xác nhận còn truy cập được và đúng nội dung trước khi nộp. Mục nào có note bắt đầu bằng [CẦN KIỂM TRA] thì chưa được xác nhận.",
+  "version": "2.0",
+  "reviewNote": "Đã kiểm tra ngày 30/11/2026: mọi link mở được (HTTP 200, chứng chỉ hợp lệ) và nội dung đã được đọc, khớp với phần mô tả. Mỗi mục có checkedAt. Báo cáo kiểm tra đầy đủ, gồm các nguồn đã loại và lý do: docs/kiem-tra-nguon-tham-khao.md. Trước khi nộp, mở lại từng link một lần nữa.",
   "sources": [
     {
       "family": "A",
-      "title": "Không gian mạng quốc gia: cảnh báo lừa đảo trực tuyến",
-      "url": "https://khonggianmang.vn",
-      "note": "[CẦN KIỂM TRA] Cổng thông tin an toàn thông tin quốc gia, có tin cảnh báo các chiêu lừa liên quan khoản vay và tín dụng."
-    },
-    {
-      "family": "A",
-      "title": "Trung tâm Thông tin tín dụng Quốc gia (CIC)",
-      "url": "https://cic.gov.vn",
-      "note": "[CẦN KIỂM TRA] Nơi tra cứu thông tin tín dụng chính thống, không có dịch vụ nào cam kết tăng điểm CIC."
+      "title": "Cảnh báo các hội nhóm “bùng nợ”, dịch vụ “xóa nợ xấu CIC”",
+      "url": "https://vnba.org.vn/vi/fe-credit-canh-bao-cac-hoi-nhom-tu-van--bung-no---khong-giup-xoa-nghia-vu-tra-no--tiem-an-nhieu-rui-ro-cho-nguoi-vay-24311.htm",
+      "publisher": "Hiệp hội Ngân hàng Việt Nam (đăng lại tin của một công ty tài chính)",
+      "published": "2026-11-18",
+      "checkedAt": "2026-11-30",
+      "note": "Không hội nhóm hay dịch vụ nào xóa được nghĩa vụ trả nợ, cũng không ai can thiệp trái quy định để xóa thông tin nợ xấu trên hệ thống CIC. Không chuyển tiền hay đưa thông tin cho người hứa “xóa nợ”."
     },
     {
       "family": "B",
-      "title": "Ngân hàng Nhà nước Việt Nam: thông tin và khuyến cáo",
-      "url": "https://www.sbv.gov.vn",
-      "note": "[CẦN KIỂM TRA] Trang chính thức của cơ quan quản lý ngân hàng, nơi đăng khuyến cáo về giả mạo nhân viên ngân hàng và lộ mã OTP."
+      "title": "Cảnh báo mạo danh ngân hàng, hướng dẫn xác thực sinh trắc học",
+      "url": "https://tinnhiemmang.vn/canh-bao-mao-danh-ngan-hang-huong-dan-nguoi-dung-xac-thuc-sinh-trac-hoc",
+      "publisher": "Tín nhiệm mạng (Trung tâm An ninh mạng Quốc gia), dẫn khuyến cáo của Cục An toàn thông tin",
+      "published": "2024-07-09",
+      "checkedAt": "2026-11-30",
+      "note": "Kẻ lừa mạo danh cán bộ ngân hàng, lấy cớ cập nhật sinh trắc học để đòi thông tin cá nhân và gửi link lạ. Khuyến cáo: xác minh qua số điện thoại trên cổng chính thức, không bấm link lạ, không cài phần mềm không rõ nguồn."
     },
     {
       "family": "B",
-      "title": "Cục An toàn thông tin: cảnh báo giả mạo thương hiệu",
-      "url": "https://ais.gov.vn",
-      "note": "[CẦN KIỂM TRA] Cơ quan nhà nước về an toàn thông tin, có hướng dẫn nhận diện cuộc gọi và tin nhắn giả mạo."
+      "title": "Bắt đối tượng dùng AI dựng kịch bản giả danh Kiểm sát viên, lừa 125 triệu đồng",
+      "url": "https://bocongan.gov.vn/bai-viet/bat-nu-quai-dung-ai-dung-kich-ban-gia-danh-kiem-sat-vien-lua-dao-chiem-doat-125-trieu-dong-1795768269",
+      "publisher": "Cổng thông tin điện tử Bộ Công an",
+      "published": "2026-11",
+      "checkedAt": "2026-11-30",
+      "note": "Giả danh cán bộ cơ quan nhà nước để đe dọa và ép chuyển tiền. Cơ quan tiến hành tố tụng không yêu cầu chuyển tiền vào tài khoản cá nhân để dàn xếp hay chấm dứt việc giải quyết vụ việc."
     },
     {
       "family": "C",
-      "title": "Không gian mạng quốc gia: tin tức cảnh báo",
-      "url": "https://khonggianmang.vn/tin-tuc",
-      "note": "[CẦN KIỂM TRA] Đường dẫn chuyên mục này là phỏng đoán, có thể không tồn tại. Nội dung dự kiến: cảnh báo link giả mạo và chiêu giao dịch treo cần đăng nhập lại."
+      "title": "Mạo danh công an hướng dẫn cài phần mềm dịch vụ công, mất 1,2 tỷ đồng",
+      "url": "https://tinnhiemmang.vn/bi-chiem-doat-12-ty-dong-vi-tin-doi-tuong-mao-danh-cong-an-huong-dan-cai-dat-phan-mem-dich-vu-cong",
+      "publisher": "Tín nhiệm mạng (Trung tâm An ninh mạng Quốc gia), dẫn khuyến cáo của Cục An toàn thông tin",
+      "published": "2024-07-09",
+      "checkedAt": "2026-11-30",
+      "note": "Kẻ lừa nói tài khoản định danh bị lỗi rồi gửi đường dẫn để cài phần mềm giả. Khuyến cáo: không cài phần mềm lạ, không truy cập link lạ, chỉ tải ứng dụng từ kho chính thống."
     },
     {
       "family": "C",
-      "title": "Chống lừa đảo: tra cứu và báo cáo trang web, số điện thoại lừa đảo",
-      "url": "https://tinnhiemmang.vn",
-      "note": "[CẦN KIỂM TRA] Hệ thống tra cứu mức tín nhiệm của website và số điện thoại, dùng để kiểm tra link lạ."
+      "title": "Chiêu trò quét mã QR trúng thưởng dẫn vào link lạ",
+      "url": "https://tingia.gov.vn/tran-lan-chieu-tro-quet-ma-qr-lua-dao-trung-thuong.html",
+      "publisher": "Trung tâm xử lý tin giả, thông tin xấu độc Việt Nam (dẫn cảnh báo của Công an TP Thủ Đức)",
+      "published": null,
+      "checkedAt": "2026-11-30",
+      "note": "Thông báo trúng thưởng kèm mã QR dẫn tới đường link lạ để khai báo thông tin cá nhân. Công an khuyến cáo không truy cập link sau khi quét mã và không nhận bưu phẩm mình không đặt."
+    },
+    {
+      "family": "C",
+      "title": "Cách kiểm tra website nghi ngờ giả mạo",
+      "url": "https://tingia.gov.vn/cach-kiem-tra-website-nghi-ngo-gia-mao.html",
+      "publisher": "Trung tâm xử lý tin giả, thông tin xấu độc Việt Nam",
+      "published": null,
+      "checkedAt": "2026-11-30",
+      "note": "Bài ngắn nêu tình trạng website giả mạo doanh nghiệp để lừa tiền và tài khoản người dân. Dùng như cảnh báo chung, bài không hướng dẫn từng bước kiểm tra."
     },
     {
       "family": "ALL",
-      "title": "Cổng dịch vụ công Bộ Công an: tố giác tội phạm",
-      "url": "https://dichvucong.bocongan.gov.vn",
-      "note": "[CẦN KIỂM TRA] Kênh chính thức để trình báo khi đã bị lừa, đi kèm hướng dẫn tới công an địa phương."
+      "title": "Phú Thọ: ngăn chặn thủ đoạn lừa đảo yêu cầu bán vàng chuyển tiền",
+      "url": "https://bocongan.gov.vn/bai-viet/phu-tho-kip-thoi-phat-hien-ngan-chan-thu-doan-lua-dao-yeu-cau-ban-vang-chuyen-tien-1796007819",
+      "publisher": "Cổng thông tin điện tử Bộ Công an",
+      "published": "2026-11",
+      "checkedAt": "2026-11-30",
+      "note": "Một người bị thao túng tâm lý trên mạng, bán tài sản để chuyển tiền. Công an khuyến cáo không bán tài sản hay chuyển tiền theo yêu cầu của người lạ khi chưa kiểm chứng, và báo công an gần nhất khi nghi ngờ."
+    },
+    {
+      "family": "ALL",
+      "title": "Chuyên mục Cảnh báo lừa đảo, Tín nhiệm mạng",
+      "url": "https://tinnhiemmang.vn/canh-bao-lua-dao",
+      "publisher": "Tín nhiệm mạng (Trung tâm An ninh mạng Quốc gia)",
+      "published": null,
+      "checkedAt": "2026-11-30",
+      "note": "Tổng hợp tin cảnh báo lừa đảo. Các bài hiện có trong chuyên mục đăng từ năm 2024."
+    },
+    {
+      "family": "ALL",
+      "title": "Tín nhiệm mạng: thông tin tổ chức và website đã được xác thực",
+      "url": "https://tinnhiemmang.vn/",
+      "publisher": "Trung tâm An ninh mạng Quốc gia",
+      "published": null,
+      "checkedAt": "2026-11-30",
+      "note": "Hệ sinh thái chứng nhận tín nhiệm, dùng để đối chiếu thông tin chính thức của một tổ chức (số điện thoại, website). Đây không phải công cụ báo cáo hay tra cứu trang web lừa đảo."
+    },
+    {
+      "family": "ALL",
+      "title": "ChongLuaDao: cảnh báo trang kém an toàn và báo cáo link nghi ngờ",
+      "url": "https://chongluadao.vn/",
+      "publisher": "Dự án cộng đồng ChongLuaDao (không phải cơ quan nhà nước)",
+      "published": null,
+      "checkedAt": "2026-11-30",
+      "note": "Có tiện ích cảnh báo khi vào trang kém an toàn và mục báo cáo link. Dùng để tra cứu thêm, kết quả không thay thế kết luận của cơ quan chức năng."
     }
   ]
 }

@@ -1,6 +1,6 @@
 # data/ — dữ liệu chính thức
 
-UI đọc trực tiếp các file trong thư mục này (`App.jsx`, `ChatPreview.jsx`, `ToolPanel.jsx`). Thư mục `src/demo/` là bản tạm cũ, không còn được import.
+UI đọc trực tiếp các file trong thư mục này (`App.jsx`, `ChatPreview.jsx`, `ToolPanel.jsx`).
 
 | File | Nội dung | Người phụ trách |
 |---|---|---|
@@ -19,6 +19,7 @@ Cách viết `safeContext`, `exclude`, `patterns`, `psychologyAxes`: xem mục "
 Tín hiệu mới phải có `psychologyAxis` (urgency, authority, greed, fear, trap) để lên biểu đồ radar tâm lý.
 
 ## Việc còn lại
-- `sources.json`: mọi `note` còn nhãn `[CẦN KIỂM TRA]`. Mở từng link, sửa hoặc bỏ link hỏng, rồi bỏ nhãn.
+- `sources.json`: 10 nguồn đã kiểm tra ngày 30/11/2026 (xem `docs/kiem-tra-nguon-tham-khao.md`, gồm các nguồn đã loại và lý do). Mở lại từng link bằng trình duyệt ngay trước khi nộp. Mỗi mục cần `publisher`, `published` (để `null` nếu không chắc), `checkedAt`.
+- Mở rộng data (case, tín hiệu, tổ hợp): xem `docs/huong-dan-mo-rong-data.md`.
 - Không PII thật. Không tên app chat hoặc ví đối thủ.
 - Đổi schema thì phải cập nhật `docs/spec.md` và báo CS.

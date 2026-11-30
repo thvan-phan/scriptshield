@@ -118,5 +118,12 @@
       }
     ]
   },
-  "safeWatch": "Điểm thấp chỉ có nghĩa là chưa thấy đủ dấu hiệu. Nếu người này nhờ chuyển tiền, đưa mã hoặc gửi link, hãy dán cả đoạn hội thoại và soi lại."
+  "safeWatch": "Điểm thấp chỉ có nghĩa là chưa thấy đủ dấu hiệu. Nếu người này nhờ chuyển tiền, đưa mã hoặc gửi link, hãy dán cả đoạn hội thoại và soi lại.",
+  "imageCheck": {
+    "title": "Tải ảnh chụp tin nhắn",
+    "hint": "Bấm để chọn hoặc kéo ảnh vào đây. JPG, PNG hoặc WebP, dưới 5 MB, một ảnh mỗi lần.",
+    "readNote": "Đã đọc chữ từ ảnh và điền vào ô phía trên. Hãy kiểm tra và sửa nếu đọc sai, rồi bấm “Kiểm tra rủi ro”.",
+    "privacy": "Ảnh chụp tin nhắn có thể chứa tên, số điện thoại hoặc số tài khoản. Hãy che các thông tin đó trước khi tải. ScriptShield không lưu ảnh. Hệ thống chỉ lấy chữ từ ảnh, việc chấm điểm do bộ quy tắc thực hiện.",
+    "unavailable": "Tính năng đọc chữ từ ảnh sắp có. Hiện tại bạn có thể dán nội dung vào ô phía trên."
+  }
 }
