@@ -1,0 +1,442 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Thêm `breakdown`, `rawScore`, `capped`, `thresholds` vào kết quả của `src/lib/rules.js`": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792646827
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792657873
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792712097
+      }
+    ],
+    "1.2 Kiểm tra Engine bằng một lệnh `node` dùng một lần (không commit)": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792647072
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792718223
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792788730
+      }
+    ],
+    "2.1 Tạo `data/guidance.json`": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792647203
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792658568
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792712786
+      }
+    ],
+    "2.2 Tạo `data/sources.json`": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792647263
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792659109
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792713271
+      }
+    ],
+    "2.3 Cập nhật `docs/spec.md` cho phần format mới": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792647324
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792718845
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792788859
+      }
+    ],
+    "3.1 Thêm font vào `index.html`": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792647400
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792659939
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792714098
+      }
+    ],
+    "3.2 Viết lại `src/styles.css` với design token và style nền": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792647504
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792719248
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792789025
+      }
+    ],
+    "3.3 Tạo `src/lib/clipboard.js` với `copyText(text)`": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792647655
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792660289
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792714703
+      }
+    ],
+    "4.1 Tạo `Nav`, `Stepper`, `Footer`": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792647777
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792793199
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792841628
+      }
+    ],
+    "4.2 Tạo `LevelBadge` và `EmptyResult`": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792647961
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792793507
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792841855
+      }
+    ],
+    "5.1 Tạo `Hero` và `ChatPreview`": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792648089
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792847165
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795793082559
+      }
+    ],
+    "5.2 Tạo `ToolPanel`": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792648322
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792847356
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795793082732
+      }
+    ],
+    "5.3 Tạo `ResultSummary`": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792648413
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792847510
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795793082845
+      }
+    ],
+    "5.4 Tạo `Insight`, `ThreeK`, `Faq`, `Sources`": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792648570
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792848240
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795793083506
+      }
+    ],
+    "6.1 Tạo `ScoreBar`": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792648771
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792848535
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795793083875
+      }
+    ],
+    "6.2 Tạo `ScoreDetail`": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792648863
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795793203991
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795793309265
+      }
+    ],
+    "7.1 Tạo `RefusalCard` và `EmergencySteps`": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792648979
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795793094747
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795793198461
+      }
+    ],
+    "7.2 Tạo `LlmSlot`": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792649027
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795793094869
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795793198528
+      }
+    ],
+    "7.3 Tạo `ActionAssistant`": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792649077
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795793204306
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795793309482
+      }
+    ],
+    "8.1 Viết lại `src/App.jsx` với state `step`, `mode`, `text`, `url`, `result`, `activeCaseId`": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792649125
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795793312954
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795793423600
+      }
+    ],
+    "9.1 Chạy `npm run build` và sửa lỗi nếu có": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792649204
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795793429046
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795793457710
+      }
+    ],
+    "9.2 Chạy `npm run dev` và đi hết luồng với case A1, B1, C1, S1 trên desktop và mobile (360px)": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792649340
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795793457960
+      },
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795793813202
+      }
+    ],
+    "1. Mở rộng Engine `analyzeText`": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792788775
+      }
+    ],
+    "2. Thêm data nội dung mới": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792788955
+      }
+    ],
+    "3. Dựng nền giao diện dùng chung": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792789082
+      }
+    ],
+    "4. Component layout dùng chung": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795792842026
+      }
+    ],
+    "5. Bước 1 — Soi (trang chủ)": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795793083585
+      }
+    ],
+    "6. Bước 2 — Chi tiết điểm": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795793309382
+      }
+    ],
+    "7. Bước 3 — Trợ lý hành động": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795793309532
+      }
+    ],
+    "8. Nối mọi thứ trong `App`": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795793423700
+      }
+    ],
+    "9. Checkpoint — kiểm chứng toàn bộ": [
+      {
+        "executionId": "383aada3-4ebd-474e-8f37-da62cdecaa6c",
+        "chatSessionId": "sess_54d995c2-a564-48ba-a5ce-4c93107ff401",
+        "timestamp": 1795793813483
+      }
+    ]
+  }
+}

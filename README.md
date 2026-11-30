@@ -26,11 +26,10 @@ Mở URL Vite in ra (thường `http://localhost:5173`).
 
 ## Hiện trạng
 - 3 màn: **Soi → Chi tiết điểm → Trợ lý hành động**
-- **UI đang chạy trên bộ DEMO** ở `src/demo/` (dữ liệu tạm do CS tạo để xem giao diện, chưa phải bản Toán KT). Mọi component đọc qua `src/demo/index.js`
-- Rule engine `src/lib/rules.js` chấm điểm từ signals trong bộ demo, chạy offline
+- **UI đọc dữ liệu chính thức** từ `data/*.json` (signals, cases, actions do Toán KT làm; guidance, sources đã chuyển thành chính thức)
+- Rule engine `src/lib/rules.js` chấm điểm từ `data/signals.json`, chạy offline
 - `LlmSlot` là chỗ gắn AI, hiện hiện "Giải thích bằng AI sẽ có ở giai đoạn sau"
-- `guidance` (mẫu từ chối, Chậm – Gọi – Giữ, bước khẩn cấp, FAQ) và `sources` (link nguồn, cần Toán KT kiểm tra) cũng nằm trong bộ demo
-- **Khi Toán KT xong** `data/*.json`: mở `src/demo/index.js`, đổi 5 dòng import từ `./x.demo.json` sang `../../data/x.json`. Không cần sửa component hay `rules.js`. Xem `data/README.md`
+- `data/guidance.json` (mẫu từ chối, Chậm – Gọi – Giữ, bước khẩn cấp, FAQ), `data/sources.json` (link nguồn, cần Toán KT kiểm tra)
 
 ## Tech stack
 | Lớp | Công nghệ | Trạng thái |
@@ -38,7 +37,7 @@ Mở URL Vite in ra (thường `http://localhost:5173`).
 | Frontend | React 18 + Vite 5, JavaScript, một file CSS với design token. Không router, không thư viện UI | Đã làm |
 | Font | Be Vietnam Pro, IBM Plex Mono (Google Fonts, thẻ `<link>`) | Đã làm |
 | Logic | `src/lib/rules.js` (rule engine) + dữ liệu JSON, chạy hoàn toàn trên trình duyệt, offline được | Đã làm |
-| Dữ liệu | `src/demo/*.json` (demo tạm), `data/*.json` (bản Toán KT, đang trống) | Đang chờ Toán KT |
+| Dữ liệu | `data/*.json` (signals, cases, actions của Toán KT; guidance, sources) | Đã làm, còn kiểm link nguồn |
 | Hosting | **AWS Amplify Hosting**: nối Git, build `npm run build`, output `dist`, có CI/CD và SSL | Kế hoạch |
 | LLM | Amazon Bedrock gọi qua **AWS Lambda + API Gateway** (hoặc Lambda Function URL) | Kế hoạch, chưa làm |
 | Giám sát | AWS Budgets, cảnh báo chi phí | Kế hoạch |
@@ -90,14 +89,13 @@ scriptshield/
   .cursor/rules/  ← rule Cursor theo vùng (data/**, src/**)
   data/           ← nội dung & scoring (Toán KT)
   src/            ← React + rules.js (CS)
-    demo/       ← bộ dữ liệu DEMO + index.js (điểm đổi nguồn dữ liệu duy nhất)
   HUONG-DAN-PUSH-CHO-BAN-TOAN-KT.md
   README.md
 ```
 
 
 ## Khai báo dữ liệu
-Theo Điều 12.4 Thể lệ. Dữ liệu cuối cùng trong `data/` do thành viên đội (vai trò Toán KT) tự soạn. **Hiện UI đọc bộ demo `src/demo/` do CS tạo tạm, nội dung sao chép từ `data/`. Cập nhật mục này khi chuyển sang `data/` chính thức.** Không dùng dữ liệu của MoMo hay của doanh nghiệp khác, không dùng dữ liệu cá nhân thật.
+Theo Điều 12.4 Thể lệ. Dữ liệu cuối cùng trong `data/` do thành viên đội (vai trò Toán KT) tự soạn. UI đọc trực tiếp `data/`. Không dùng dữ liệu của MoMo hay của doanh nghiệp khác, không dùng dữ liệu cá nhân thật.
 
 | Dữ liệu | Nguồn | Phạm vi dùng | Căn cứ |
 |---|---|---|---|
