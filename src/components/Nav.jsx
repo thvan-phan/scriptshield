@@ -1,16 +1,20 @@
 const LINKS = [
-  { label: 'Soi', anchor: 'soi', current: true },
+  { label: 'Soi', anchor: 'soi' },
+  { label: 'Thủ đoạn', anchor: 'thu-doan' },
   { label: 'FAQ', anchor: 'faq' },
   { label: 'Nguồn', anchor: 'nguon' },
 ]
 
-// step: 'soi' | 'chitiet' | 'hanhdong'. Ở bước 2/3, bấm mục nav gọi goHome(anchor).
+const INFO_PAGES = new Set(['faq', 'nguon', 'thu-doan'])
+
+// step: 'soi' | 'chitiet' | 'hanhdong' | 'faq' | 'nguon' | 'thu-doan'.
+// Thủ đoạn / FAQ / Nguồn là trang riêng; Soi về trang chủ.
 export default function Nav({ step = 'soi', goHome }) {
+  const current = INFO_PAGES.has(step) ? step : 'soi'
+
   function handle(e, anchor) {
-    if (step !== 'soi' && goHome) {
-      e.preventDefault()
-      goHome(anchor)
-    }
+    e.preventDefault()
+    if (goHome) goHome(anchor)
   }
 
   return (
@@ -29,10 +33,9 @@ export default function Nav({ step = 'soi', goHome }) {
         {LINKS.map((l) => (
           <a
             key={l.anchor}
-            className={`nav-link${l.current ? ' active' : ''}`}
+            className={`nav-link${current === l.anchor ? ' active' : ''}`}
             href={`#${l.anchor}`}
-            // "Soi" active trong cả luồng 3 bước
-            aria-current={l.current ? 'page' : undefined}
+            aria-current={current === l.anchor ? 'page' : undefined}
             onClick={(e) => handle(e, l.anchor)}
           >
             {l.label}

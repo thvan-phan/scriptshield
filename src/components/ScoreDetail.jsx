@@ -1,9 +1,9 @@
 import LevelBadge from './LevelBadge.jsx'
 import ScoreBar from './ScoreBar.jsx'
-import Insight from './Insight.jsx'
 import PsychologyRadar from './PsychologyRadar.jsx'
 import LinkNotice from './LinkNotice.jsx'
 import { labelText } from './LevelBadge.jsx'
+import { signalLabel } from '../lib/signalLabels.js'
 
 // Bước 2: chi tiết điểm. Mọi số liệu lấy từ result (Engine), không hardcode.
 export default function ScoreDetail({ result, guidance, onBack, onNext }) {
@@ -38,8 +38,8 @@ export default function ScoreDetail({ result, guidance, onBack, onNext }) {
               role="row"
               key={`${b.id}-${i}`}
             >
-              <span role="cell" data-label="Tín hiệu" className="mono">
-                {b.type === 'pattern' ? 'Kịch bản' : b.id}
+              <span role="cell" data-label="Tín hiệu">
+                {b.type === 'pattern' ? 'Kịch bản' : signalLabel(b.id)}
               </span>
               <span role="cell" data-label="Từ khóa khớp">{b.keyword}</span>
               <span role="cell" data-label="Nhóm">{labelText(b.family)}</span>
@@ -58,7 +58,6 @@ export default function ScoreDetail({ result, guidance, onBack, onNext }) {
 
       {result.inputMode === 'link' && <LinkNotice guidance={guidance} />}
       <PsychologyRadar psychology={result.psychology} />
-      <Insight guidance={guidance} />
 
       <div className="detail-actions">
         <button type="button" className="btn-ghost" onClick={onBack}>Soi lại</button>

@@ -276,7 +276,13 @@
         "pending funds",
         "payment on hold",
         "unrecognized device",
-        "claim your refund"
+        "claim your refund",
+        "chưa gắn vneid",
+        "chua gan vneid",
+        "chưa liên kết vneid",
+        "chua lien ket vneid",
+        "chưa tích hợp vneid",
+        "chua tich hop vneid"
       ]
     },
     {
@@ -538,6 +544,227 @@
         "bị kẹt",
         "bi ket"
       ]
+    },
+    {
+      "id": "de_doa_no",
+      "family": "C",
+      "weight": 35,
+      "psychologyAxis": "fear",
+      "keywords": [
+        "công khai hình ảnh",
+        "cong khai hinh anh",
+        "công khai danh bạ",
+        "cong khai danh ba",
+        "cày danh bạ",
+        "cay danh ba",
+        "bôi nhọ",
+        "boi nho",
+        "giật nợ",
+        "giat no",
+        "chiếm giữ tài sản",
+        "chiem giu tai san",
+        "mất việc tự chịu",
+        "mat viec tu chiu",
+        "ảnh hưởng uy tín",
+        "anh huong uy tin",
+        "trốn tránh không trả",
+        "tron tranh khong tra",
+        "phát tán hình ảnh",
+        "phat tan hinh anh",
+        "hình ảnh nhạy cảm",
+        "hinh anh nhay cam",
+        "tung ảnh nhạy cảm",
+        "tung anh nhay cam"
+      ]
+    },
+    {
+      "id": "gia_danh_co_quan",
+      "family": "B",
+      "weight": 30,
+      "psychologyAxis": "authority",
+      "keywords": [
+        "tôi là công an",
+        "toi la cong an",
+        "bên công an",
+        "ben cong an",
+        "cán bộ công an",
+        "can bo cong an",
+        "cán bộ điều tra",
+        "can bo dieu tra",
+        "điều tra viên",
+        "dieu tra vien",
+        "viện kiểm sát",
+        "vien kiem sat",
+        "kiểm sát viên",
+        "kiem sat vien",
+        "tòa án nhân dân",
+        "toa an nhan dan",
+        "lệnh bắt",
+        "lenh bat",
+        "lệnh truy nã",
+        "lenh truy na",
+        "rửa tiền",
+        "rua tien",
+        "liên quan vụ án",
+        "lien quan vu an",
+        "liên quan đường dây",
+        "lien quan duong day"
+      ]
+    },
+    {
+      "id": "chuyen_tien_tam_giu",
+      "family": "B",
+      "weight": 30,
+      "psychologyAxis": "fear",
+      "keywords": [
+        "tài khoản tạm giữ",
+        "tai khoan tam giu",
+        "tài khoản an toàn",
+        "tai khoan an toan",
+        "tài khoản thứ ba",
+        "tai khoan thu ba",
+        "chuyển toàn bộ tiền",
+        "chuyen toan bo tien",
+        "chứng minh tài sản",
+        "chung minh tai san",
+        "xác minh nguồn tiền",
+        "xac minh nguon tien",
+        "dàn xếp vụ việc",
+        "dan xep vu viec",
+        "chuyển tiền để xác minh",
+        "chuyen tien de xac minh"
+      ]
+    },
+    {
+      "id": "cai_app_la",
+      "family": "C",
+      "weight": 30,
+      "psychologyAxis": "trap",
+      "keywords": [
+        "tải ứng dụng theo đường dẫn",
+        "tai ung dung theo duong dan",
+        "tải app theo link",
+        "tai app theo link",
+        "cài ứng dụng theo link",
+        "cai ung dung theo link",
+        "cài app",
+        "cai app",
+        "cài đặt phần mềm",
+        "cai dat phan mem",
+        "cài phần mềm",
+        "cai phan mem",
+        "chia sẻ màn hình",
+        "chia se man hinh",
+        "điều khiển từ xa",
+        "dieu khien tu xa",
+        "ứng dụng dịch vụ công",
+        "ung dung dich vu cong",
+        "phần mềm dịch vụ công",
+        "phan mem dich vu cong"
+      ]
+    },
+    {
+      "id": "loi_nhuan_cao",
+      "family": "A",
+      "weight": 20,
+      "psychologyAxis": "greed",
+      "keywords": [
+        "lợi nhuận khủng",
+        "loi nhuan khung",
+        "siêu lợi nhuận",
+        "sieu loi nhuan",
+        "lợi nhuận cao",
+        "loi nhuan cao",
+        "cam kết lãi",
+        "cam ket lai",
+        "lãi mỗi tuần",
+        "lai moi tuan",
+        "lãi mỗi ngày",
+        "lai moi ngay",
+        "có lời ngay",
+        "co loi ngay",
+        "sàn đầu tư",
+        "san dau tu",
+        "sàn tiền ảo",
+        "san tien ao",
+        "đầu tư tiền ảo",
+        "dau tu tien ao",
+        "trúng thưởng",
+        "trung thuong",
+        "nhận thưởng",
+        "nhan thuong",
+        "có lãi được",
+        "co lai duoc",
+        "tiền phí lời",
+        "tien phi loi",
+        "hưởng phần trăm",
+        "huong phan tram",
+        "ăn phần trăm",
+        "an phan tram",
+        "hưởng hoa hồng",
+        "huong hoa hong"
+      ]
+    },
+    {
+      "id": "nap_tien_truoc",
+      "family": "A",
+      "weight": 25,
+      "psychologyAxis": "trap",
+      "keywords": [
+        "nạp vốn",
+        "nap von",
+        "nạp trước",
+        "nap truoc",
+        "nạp tiền để",
+        "nap tien de",
+        "phí tuyển dụng",
+        "phi tuyen dung",
+        "phí đồng phục",
+        "phi dong phuc",
+        "phí đào tạo",
+        "phi dao tao",
+        "phí bảo đảm vị trí",
+        "phi bao dam vi tri",
+        "phí nhận thưởng",
+        "phi nhan thuong",
+        "đóng phí nhận",
+        "dong phi nhan",
+        "nộp phí trước",
+        "nop phi truoc",
+        "mua usdt",
+        "nạp usdt",
+        "nap usdt"
+      ]
+    },
+    {
+      "id": "cho_thue_tai_khoan",
+      "family": "A",
+      "weight": 30,
+      "psychologyAxis": "trap",
+      "keywords": [
+        "cho thuê tài khoản",
+        "cho thue tai khoan",
+        "thuê tài khoản",
+        "thue tai khoan",
+        "mượn tài khoản",
+        "muon tai khoan",
+        "mở tài khoản cho",
+        "mo tai khoan cho",
+        "mở tài khoản rồi",
+        "mo tai khoan roi",
+        "nhận tiền khách",
+        "nhan tien khach",
+        "nhận tiền của khách",
+        "nhan tien cua khach",
+        "nhận tiền giúp khách",
+        "nhan tien giup khach",
+        "chuyển tiền về giúp",
+        "chuyen tien ve giup",
+        "hỗ trợ thanh toán",
+        "ho tro thanh toan",
+        "quản lý giao dịch",
+        "quan ly giao dich"
+      ]
     }
   ],
   "patterns": [
@@ -607,6 +834,79 @@
         "nho_chuyen_tien"
       ],
       "label": "Kể đang kẹt tiền rồi nhờ chuyển khoản"
+    },
+    {
+      "id": "de_doa_doi_no",
+      "family": "C",
+      "bonus": 20,
+      "all": [
+        "de_doa_no"
+      ],
+      "any": [
+        "link_rut_gon",
+        "link_gia_mao",
+        "login_la"
+      ],
+      "label": "Đe dọa đòi nợ rồi ép thanh toán qua link"
+    },
+    {
+      "id": "co_quan_doi_tien",
+      "family": "B",
+      "bonus": 20,
+      "all": [
+        "gia_danh_co_quan"
+      ],
+      "any": [
+        "chuyen_tien_tam_giu",
+        "gap"
+      ],
+      "label": "Tự xưng cơ quan pháp luật rồi ép chuyển tiền"
+    },
+    {
+      "id": "cai_app_doi_ma",
+      "family": "C",
+      "bonus": 15,
+      "all": [
+        "cai_app_la"
+      ],
+      "any": [
+        "otp",
+        "login_la",
+        "link_gia_mao",
+        "link_rut_gon",
+        "giai_ngan"
+      ],
+      "label": "Dụ cài ứng dụng hoặc chia sẻ màn hình để chiếm tài khoản"
+    },
+    {
+      "id": "nap_truoc_nhan_sau",
+      "family": "A",
+      "bonus": 15,
+      "all": [
+        "nap_tien_truoc"
+      ],
+      "any": [
+        "loi_nhuan_cao",
+        "tien_treo",
+        "thuong_qr",
+        "gap",
+        "nho_chuyen_tien"
+      ],
+      "label": "Hứa lợi nhuận hoặc việc làm, đòi nạp tiền trước"
+    },
+    {
+      "id": "nhan_tien_ho_huong_loi",
+      "family": "A",
+      "bonus": 15,
+      "all": [
+        "cho_thue_tai_khoan"
+      ],
+      "any": [
+        "loi_nhuan_cao",
+        "thuong_qr",
+        "nap_tien_truoc"
+      ],
+      "label": "Nhờ nhận tiền hộ hoặc cho thuê tài khoản để hưởng phí"
     }
   ]
 }

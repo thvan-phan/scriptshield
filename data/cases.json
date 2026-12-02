@@ -4,10 +4,11 @@
       "id": "A1",
       "title": "Vay hộ tăng điểm CIC",
       "family": "A",
+      "showcase": true,
       "expectedLevel": "red",
       "lang": "vi",
       "scamDna": "Trap + Greed + Urgency",
-      "text": "Người lạ: Chào bạn, mình bên bộ phận hỗ trợ điểm tín dụng.\nBạn: Có chuyện gì vậy bạn?\nNgười lạ: Điểm CIC của bạn đang thấp, bên mình hỗ trợ làm hộ khoản vay 15 triệu để tăng điểm CIC rất nhanh.\nBạn: Vay rồi sao mình trả nổi?\nNgười lạ: Bạn chỉ cần đứng tên vay hộ thôi, tiền về ví bạn quét mã QR chuyển lại tiền trả lại khoản vay cho bên mình.\nNgười lạ: Xong bên mình gửi bạn nhận hoa hồng 2 triệu, đang cần chốt gấp trong 10 phút nhé!"
+      "text": "Đối phương: Chào bạn, mình bên bộ phận hỗ trợ điểm tín dụng.\nBạn: Có chuyện gì vậy bạn?\nĐối phương: Điểm CIC của bạn đang thấp, bên mình hỗ trợ làm hộ khoản vay 15 triệu để tăng điểm CIC rất nhanh.\nBạn: Vay rồi sao mình trả nổi?\nĐối phương: Bạn chỉ cần đứng tên vay hộ thôi, tiền về ví bạn quét mã QR chuyển lại tiền trả lại khoản vay cho bên mình.\nĐối phương: Xong bên mình gửi bạn nhận hoa hồng 2 triệu, đang cần chốt gấp trong 10 phút nhé!"
     },
     {
       "id": "A2",
@@ -16,7 +17,7 @@
       "expectedLevel": "red",
       "lang": "vi",
       "scamDna": "Trap + Greed + Urgency",
-      "text": "Người lạ: Alo bạn ơi, tài khoản ngân hàng mình đang bị giới hạn hạn mức ngày.\nNgười lạ: Mình nhờ bạn nhận giúp tiền từ khách chuyển vào ví điện tử của bạn được không?\nBạn: Tiền gì mà nhiều vậy?\nNgười lạ: Tiền hàng thôi, nhận xong bạn quét mã QR chuyển lại tiền sang tài khoản này giúp mình.\nNgười lạ: Mình gửi bạn tiền hoa hồng 500k uống nước, đang cần gấp lắm bạn làm ngay bây giờ giúp mình nha!"
+      "text": "Đối phương: Alo bạn ơi, tài khoản ngân hàng mình đang bị giới hạn hạn mức ngày.\nĐối phương: Mình nhờ bạn nhận giúp tiền từ khách chuyển vào ví điện tử của bạn được không?\nBạn: Tiền gì mà nhiều vậy?\nĐối phương: Tiền hàng thôi, nhận xong bạn quét mã QR chuyển lại tiền sang tài khoản này giúp mình.\nĐối phương: Mình gửi bạn tiền hoa hồng 500k uống nước, đang cần gấp lắm bạn làm ngay bây giờ giúp mình nha!"
     },
     {
       "id": "A3",
@@ -34,16 +35,17 @@
       "expectedLevel": "red",
       "lang": "vi",
       "scamDna": "Trap + Greed + Urgency",
-      "text": "Người lạ: Em đang cần tìm người đứng tên vay hộ hạn mức 20 triệu.\nBạn: Rồi ai đóng tiền hàng tháng?\nNgười lạ: Bên em lo tất, anh nhận tiền xong chỉ cần quét mã QR thanh toán trả lại cho bên em.\nNgười lạ: Chiết khấu tiền công đứng tên gửi anh 3 triệu ngay trong ngày, anh làm gấp giúp em để kịp chốt sổ nhé."
+      "text": "Đối phương: Em đang cần tìm người đứng tên vay hộ hạn mức 20 triệu.\nBạn: Rồi ai đóng tiền hàng tháng?\nĐối phương: Bên em lo tất, anh nhận tiền xong chỉ cần quét mã QR thanh toán trả lại cho bên em.\nĐối phương: Chiết khấu tiền công đứng tên gửi anh 3 triệu ngay trong ngày, anh làm gấp giúp em để kịp chốt sổ nhé."
     },
     {
       "id": "A5",
       "title": "Bẫy chuyển khoản nhầm ép quét mã QR",
       "family": "A",
+      "showcase": true,
       "expectedLevel": "red",
       "lang": "vi",
       "scamDna": "Trap + Greed + Urgency",
-      "text": "Người lạ: Alo bạn ơi, nãy mình lỡ chuyển khoản nhầm 5 triệu vào ví của bạn rồi.\nBạn: Ơ để mình kiểm tra lại app xem.\nNgười lạ: Đúng số đuôi đó bạn, bạn quét mã QR này để chuyển lại tiền giúp mình nhé, đừng chuyển qua số tài khoản.\nNgười lạ: Tiền hàng của công ty nên mình đang cần gấp ngay bây giờ, làm liền giúp mình nha!"
+      "text": "Đối phương: Alo bạn ơi, nãy mình lỡ chuyển khoản nhầm 5 triệu vào ví của bạn rồi.\nBạn: Ơ để mình kiểm tra lại app xem.\nĐối phương: Đúng số đuôi đó bạn, bạn quét mã QR này để chuyển lại tiền giúp mình nhé, đừng chuyển qua số tài khoản.\nĐối phương: Tiền hàng của công ty nên mình đang cần gấp ngay bây giờ, làm liền giúp mình nha!"
     },
     {
       "id": "A6",
@@ -76,19 +78,21 @@
       "id": "B1",
       "title": "OTP giải ngân giả",
       "family": "B",
+      "showcase": true,
       "expectedLevel": "red",
       "lang": "vi",
       "scamDna": "Trap + Fear + Urgency",
-      "text": "Người lạ: Chào anh, hồ sơ vay 30 triệu của anh đã được duyệt giải ngân.\nBạn: Ủa mình đâu có đăng ký vay đâu?\nNgười lạ: Hệ thống ghi nhận có hồ sơ trên tên anh, giờ muốn hủy hoặc giải ngân đều phải xác minh tài khoản.\nNgười lạ: Hệ thống vừa gửi tin nhắn mã xác thực 6 số, anh đọc mã OTP cho em để bộ phận xử lý ngay lập tức.\nNgười lạ: Làm gấp trong 5 phút không là tự động trừ phí hợp đồng đó anh."
+      "text": "Đối phương: Chào anh, hồ sơ vay 30 triệu của anh đã được duyệt giải ngân.\nBạn: Ủa mình đâu có đăng ký vay đâu?\nĐối phương: Hệ thống ghi nhận có hồ sơ trên tên anh, giờ muốn hủy hoặc giải ngân đều phải xác minh tài khoản.\nĐối phương: Hệ thống vừa gửi tin nhắn mã xác thực 6 số, anh đọc mã OTP cho em để bộ phận xử lý ngay lập tức.\nĐối phương: Làm gấp trong 5 phút không là tự động trừ phí hợp đồng đó anh."
     },
     {
       "id": "B2",
       "title": "Giả nhân viên ví điện tử đòi OTP",
       "family": "B",
+      "showcase": true,
       "expectedLevel": "red",
       "lang": "vi",
       "scamDna": "Authority + Fear + Trap + Urgency",
-      "text": "Người lạ: Chào anh chị, tôi là nhân viên hỗ trợ tổng đài ví điện tử.\nNgười lạ: Tài khoản của anh chị đang có dấu hiệu đăng nhập bất thường và sắp bị khóa.\nBạn: Có thật không ạ?\nNgười lạ: Thật ạ, anh chị cung cấp ngay mã OTP gửi về số điện thoại để chuyên viên hỗ trợ cập nhật sinh trắc học và mở khóa.\nNgười lạ: Việc này khẩn cấp, anh chị đọc mã ngay bây giờ và đừng nói với ai kẻo lộ thông tin bảo mật."
+      "text": "Đối phương: Chào anh chị, tôi là nhân viên hỗ trợ tổng đài ví điện tử.\nĐối phương: Tài khoản của anh chị đang có dấu hiệu đăng nhập bất thường và sắp bị khóa.\nBạn: Có thật không ạ?\nĐối phương: Thật ạ, anh chị cung cấp ngay mã OTP gửi về số điện thoại để chuyên viên hỗ trợ cập nhật sinh trắc học và mở khóa.\nĐối phương: Việc này khẩn cấp, anh chị đọc mã ngay bây giờ và đừng nói với ai kẻo lộ thông tin bảo mật."
     },
     {
       "id": "B3",
@@ -97,7 +101,7 @@
       "expectedLevel": "yellow",
       "lang": "vi",
       "scamDna": "Fear + Trap",
-      "text": "Người lạ: Chào bạn, bên mình đang hỗ trợ nâng hạn mức giao dịch ví lên 100 triệu miễn phí.\nBạn: Sao tự nhiên được nâng vậy?\nNgười lạ: Chương trình tri ân cuối năm, bạn chuẩn bị nhận mã xác nhận hệ thống gửi về rồi đọc cho hỗ trợ viên hoàn tất hồ sơ nhé."
+      "text": "Đối phương: Chào bạn, bên mình đang hỗ trợ nâng hạn mức giao dịch ví lên 100 triệu miễn phí.\nBạn: Sao tự nhiên được nâng vậy?\nĐối phương: Chương trình tri ân cuối năm, bạn chuẩn bị nhận mã xác nhận hệ thống gửi về rồi đọc cho hỗ trợ viên hoàn tất hồ sơ nhé."
     },
     {
       "id": "B4",
@@ -106,7 +110,7 @@
       "expectedLevel": "red",
       "lang": "vi",
       "scamDna": "Authority + Trap + Urgency",
-      "text": "Người lạ: Tổng đài thông báo tài khoản ví của quý khách vừa bị liên kết gói bảo hiểm 5 triệu/tháng.\nBạn: Tôi có đăng ký đâu mà trừ tiền?\nNgười lạ: Nếu không hủy ngay hệ thống sẽ tự động trừ tiền sau 5 phút.\nNgười lạ: Chuyên viên hỗ trợ đang gửi mã xác thực, quý khách đọc mã OTP ngay trong 5 phút để hủy gấp!"
+      "text": "Đối phương: Tổng đài thông báo tài khoản ví của quý khách vừa bị liên kết gói bảo hiểm 5 triệu/tháng.\nBạn: Tôi có đăng ký đâu mà trừ tiền?\nĐối phương: Nếu không hủy ngay hệ thống sẽ tự động trừ tiền sau 5 phút.\nĐối phương: Chuyên viên hỗ trợ đang gửi mã xác thực, quý khách đọc mã OTP ngay trong 5 phút để hủy gấp!"
     },
     {
       "id": "B5",
@@ -115,7 +119,7 @@
       "expectedLevel": "red",
       "lang": "vi",
       "scamDna": "Authority + Fear + Trap + Urgency",
-      "text": "Người lạ: Anh ơi em là shipper giao đơn hàng 120k, anh chuyển nhầm vào tài khoản đăng ký gói hội viên rồi!\nBạn: Hả, sao lại gói hội viên?\nNgười lạ: Dạ hệ thống tự động trừ 3 triệu mỗi tháng đó anh, anh nhắn cho tổng đài viên hỗ trợ hủy gói liền đi.\nTổng đài giả: Chào anh, để hủy gói hội viên và xác thực sinh trắc học, anh đọc gấp mã OTP 6 số gửi về máy trong 5 phút nhé."
+      "text": "Đối phương: Anh ơi em là shipper giao đơn hàng 120k, anh chuyển nhầm vào tài khoản đăng ký gói hội viên rồi!\nBạn: Hả, sao lại gói hội viên?\nĐối phương: Dạ hệ thống tự động trừ 3 triệu mỗi tháng đó anh, anh nhắn cho tổng đài viên hỗ trợ hủy gói liền đi.\nTổng đài giả: Chào anh, để hủy gói hội viên và xác thực sinh trắc học, anh đọc gấp mã OTP 6 số gửi về máy trong 5 phút nhé."
     },
     {
       "id": "B6",
@@ -128,25 +132,27 @@
         "otp",
         "gia_danh_doi_ma"
       ],
-      "text": "Người lạ: Tôi là nhân viên ngân hàng bên bộ phận giải ngân.\nNgười lạ: Nếu anh không cung cấp mã OTP trong 5 phút, hồ sơ vay sẽ bị hủy.\nBạn: Mã này để làm gì vậy?\nNgười lạ: Anh đọc mã cho tôi ngay bây giờ."
+      "text": "Đối phương: Tôi là nhân viên ngân hàng bên bộ phận giải ngân.\nĐối phương: Nếu anh không cung cấp mã OTP trong 5 phút, hồ sơ vay sẽ bị hủy.\nBạn: Mã này để làm gì vậy?\nĐối phương: Anh đọc mã cho tôi ngay bây giờ."
     },
     {
       "id": "C1",
       "title": "Tiền quốc tế bị treo kèm link lạ",
       "family": "C",
+      "showcase": true,
       "expectedLevel": "red",
       "lang": "vi",
       "scamDna": "Fear + Trap + Urgency",
-      "text": "Người lạ: Thông báo bạn có khoản tiền quốc tế 15 triệu từ người thân gửi về đang bị treo.\nBạn: Sao lại bị treo vậy?\nNgười lạ: Do giao dịch lỗi thông tin nên hệ thống tạm giữ khoản tiền đang chờ.\nNgười lạ: Bạn bấm vào link https://bit.ly/nhan-tien-treo rồi đăng nhập vào link để xác nhận tại web nhé.\nNgười lạ: Phải xử lý gấp trong 10 phút kẻo tiền bị hoàn ngược về nước ngoài!"
+      "text": "Đối phương: Thông báo bạn có khoản tiền quốc tế 15 triệu từ người thân gửi về đang bị treo.\nBạn: Sao lại bị treo vậy?\nĐối phương: Do giao dịch lỗi thông tin nên hệ thống tạm giữ khoản tiền đang chờ.\nĐối phương: Bạn bấm vào link https://bit.ly/nhan-tien-treo rồi đăng nhập vào link để xác nhận tại web nhé.\nĐối phương: Phải xử lý gấp trong 10 phút kẻo tiền bị hoàn ngược về nước ngoài!"
     },
     {
       "id": "C2",
       "title": "Hoàn tiền lỗi + website giả mạo",
       "family": "C",
+      "showcase": true,
       "expectedLevel": "red",
       "lang": "vi",
       "scamDna": "Authority + Fear + Trap + Urgency",
-      "text": "Người lạ: Hệ thống phát hiện đơn hàng hoàn tiền của bạn bị lỗi hệ thống.\nBạn: Vậy giờ làm sao nhận lại tiền?\nNgười lạ: Tài khoản bị khóa tính năng nhận tiền rồi, bạn nhấn vào link https://momo-hoantien.xyz/login để mở khóa.\nNgười lạ: Nhớ nhập tài khoản vào để xác minh ngay bây giờ kẻo muộn là bị hủy khoản hoàn nhé!"
+      "text": "Đối phương: Hệ thống phát hiện đơn hàng hoàn tiền của bạn bị lỗi hệ thống.\nBạn: Vậy giờ làm sao nhận lại tiền?\nĐối phương: Tài khoản bị khóa tính năng nhận tiền rồi, bạn nhấn vào link https://momo-hoantien.xyz/login để mở khóa.\nĐối phương: Nhớ nhập tài khoản vào để xác minh ngay bây giờ kẻo muộn là bị hủy khoản hoàn nhé!"
     },
     {
       "id": "C3",
@@ -164,7 +170,7 @@
       "expectedLevel": "red",
       "lang": "vi",
       "scamDna": "Authority + Trap + Urgency",
-      "text": "Người lạ: Chúc mừng bạn may mắn trúng phần quà tri ân 5 triệu đồng!\nBạn: Nhận như thế nào vậy?\nNgười lạ: Bạn mở link này https://nhanqua-2026.vip rồi đăng nhập vào link.\nNgười lạ: Sau đó điền mật khẩu ví và chụp 2 mặt CCCD gửi lên để xác nhận nhận thưởng gấp trong ngày nhé!"
+      "text": "Đối phương: Chúc mừng bạn may mắn trúng phần quà tri ân 5 triệu đồng!\nBạn: Nhận như thế nào vậy?\nĐối phương: Bạn mở link này https://nhanqua-2026.vip rồi đăng nhập vào link.\nĐối phương: Sau đó điền mật khẩu ví và chụp 2 mặt CCCD gửi lên để xác nhận nhận thưởng gấp trong ngày nhé!"
     },
     {
       "id": "C5",
@@ -173,7 +179,7 @@
       "expectedLevel": "red",
       "lang": "vi",
       "scamDna": "Greed + Fear + Trap + Urgency",
-      "text": "Người lạ: Bạn ơi mình nhờ nhận giúp tiền khách chuyển khoản qua ví, xong mình gửi tiền hoa hồng 300k.\nBạn: Tiền chưa thấy vào ví mình ơi?\nNgười lạ: Ôi hệ thống báo giao dịch lỗi nên khoản tiền đang chờ bị treo rồi!\nNgười lạ: Bạn bấm vào link https://bit.ly/mo-khoa-tien rồi đăng nhập vào link điền mật khẩu ví để giải tỏa gấp trong 5 phút nhé!"
+      "text": "Đối phương: Bạn ơi mình nhờ nhận giúp tiền khách chuyển khoản qua ví, xong mình gửi tiền hoa hồng 300k.\nBạn: Tiền chưa thấy vào ví mình ơi?\nĐối phương: Ôi hệ thống báo giao dịch lỗi nên khoản tiền đang chờ bị treo rồi!\nĐối phương: Bạn bấm vào link https://bit.ly/mo-khoa-tien rồi đăng nhập vào link điền mật khẩu ví để giải tỏa gấp trong 5 phút nhé!"
     },
     {
       "id": "C6",
@@ -182,12 +188,13 @@
       "expectedLevel": "red",
       "lang": "vi",
       "scamDna": "Authority + Fear + Trap + Urgency",
-      "text": "Người lạ: Bạn hoàn thành nhiệm vụ đơn hàng số 5 là rút được cả gốc lẫn lãi về ví nhé.\nBạn: Sao mình bấm rút mà hệ thống báo lỗi không rút được?\nNgười lạ: Do bạn thao tác chậm nên vốn treo trên hệ thống rồi! Bạn truy cập web https://thuhoivon-nhiemvu.xyz/login đăng nhập vào link và nộp phí kích hoạt gấp trong ngày để mở khóa nhé."
+      "text": "Đối phương: Bạn hoàn thành nhiệm vụ đơn hàng số 5 là rút được cả gốc lẫn lãi về ví nhé.\nBạn: Sao mình bấm rút mà hệ thống báo lỗi không rút được?\nĐối phương: Do bạn thao tác chậm nên vốn treo trên hệ thống rồi! Bạn truy cập web https://thuhoivon-nhiemvu.xyz/login đăng nhập vào link và nộp phí kích hoạt gấp trong ngày để mở khóa nhé."
     },
     {
       "id": "S1",
       "title": "Chat bạn bè rủ đi ăn",
       "family": "SAFE",
+      "showcase": true,
       "expectedLevel": "safe",
       "lang": "vi",
       "scamDna": "None",
@@ -307,7 +314,224 @@
       "mustHit": [
         "ke_kho_tien"
       ],
-      "text": "Bạn: M đang đâu v. Tao đang mua đồ ở ngoài mà hết tiền trong tài khoản rồi.\nHuy: Ủa vậy về nhà lấy thẻ đi, tao đợi ở quán."
+      "text": "Huy: M đang đâu v. Tao đang mua đồ ở ngoài mà hết tiền trong tài khoản rồi.\nBạn: Ủa vậy về nhà lấy thẻ đi, tao đợi ở quán."
+    },
+    {
+      "id": "A8",
+      "title": "Chuyển nhầm rồi viện cớ VNeID, đòi trả sang tài khoản khác",
+      "family": "A",
+      "expectedLevel": "red",
+      "lang": "vi",
+      "scamDna": "Authority + Fear + Urgency",
+      "mustHit": [
+        "vay_ho",
+        "chuyen_tien_tam_giu"
+      ],
+      "source": "https://www.vietnam.vn/en/cong-an-ha-noi-vach-tran-kich-ban-muon-co-vneid-de-lua-dao-tu-vu-chuyen-tien-nham",
+      "text": "Đối phương: Em ơi chị chuyển nhầm 4 triệu vào tài khoản em, em kiểm tra giúp chị.\nBạn: Dạ để em xem lại.\nĐối phương: Tài khoản gốc của chị bị khóa vì chưa gắn VNeID nên không nhận lại được, em chuyển trả sang tài khoản thứ ba này giúp chị nhé.\nĐối phương: Em làm gấp trong hôm nay giúp chị, không là chị phải báo ngân hàng."
+    },
+    {
+      "id": "A9",
+      "title": "Mạo danh tập đoàn tuyển cộng tác viên, đòi nộp phí đào tạo",
+      "family": "A",
+      "expectedLevel": "red",
+      "lang": "vi",
+      "scamDna": "Greed + Trap + Urgency",
+      "mustHit": [
+        "nap_tien_truoc",
+        "nap_truoc_nhan_sau"
+      ],
+      "source": "https://tingia.gov.vn/canh-bao-mao-danh-lua-dao-tuyen-dung.html",
+      "text": "Đối phương: Chào bạn, bên mình là phòng nhân sự tập đoàn, đang tuyển cộng tác viên online việc nhẹ lương cao.\nBạn: Công việc làm gì vậy ạ?\nĐối phương: Bạn làm nhiệm vụ theo đơn, mỗi đơn nhận hoa hồng 15%.\nĐối phương: Trước khi nhận việc bạn nộp phí đào tạo và phí đồng phục 500 nghìn, chuyển ngay hôm nay để giữ vị trí nhé."
+    },
+    {
+      "id": "A10",
+      "title": "Quảng cáo đầu tư tiền ảo cam kết lãi, đòi nạp vốn",
+      "family": "A",
+      "expectedLevel": "yellow",
+      "lang": "vi",
+      "scamDna": "Greed + Trap",
+      "mustHit": [
+        "loi_nhuan_cao",
+        "nap_tien_truoc"
+      ],
+      "source": "https://tingia.gov.vn/cuc-du-lich.html",
+      "text": "Đối phương: Dự án này có lãnh đạo bảo trợ, cam kết lãi 30% mỗi tháng, nhiều người tham gia rồi.\nBạn: Tham gia kiểu gì vậy?\nĐối phương: Anh nạp vốn vào sàn tiền ảo của bên em, tối thiểu 10 triệu là có lời ngay."
+    },
+    {
+      "id": "B7",
+      "title": "Tự xưng công an, ép chuyển tiền vào tài khoản tạm giữ",
+      "family": "B",
+      "expectedLevel": "red",
+      "lang": "vi",
+      "scamDna": "Authority + Fear + Urgency",
+      "mustHit": [
+        "gia_danh_co_quan",
+        "chuyen_tien_tam_giu",
+        "co_quan_doi_tien"
+      ],
+      "source": "https://bocongan.gov.vn/bai-viet/bat-nu-quai-dung-ai-dung-kich-ban-gia-danh-kiem-sat-vien-lua-dao-chiem-doat-125-trieu-dong-1795768269",
+      "text": "Đối phương: Tôi là cán bộ điều tra, anh đang liên quan vụ án rửa tiền.\nBạn: Tôi có làm gì đâu?\nĐối phương: Để chứng minh trong sạch, anh chuyển toàn bộ tiền vào tài khoản tạm giữ để cơ quan xác minh nguồn tiền.\nĐối phương: Việc này phải giữ bí mật, anh làm ngay lập tức, không được nói với ai."
+    },
+    {
+      "id": "B8",
+      "title": "Tự xưng kiểm sát viên, đòi chuyển tiền để dàn xếp vụ việc",
+      "family": "B",
+      "expectedLevel": "red",
+      "lang": "vi",
+      "scamDna": "Authority + Fear",
+      "mustHit": [
+        "gia_danh_co_quan",
+        "co_quan_doi_tien"
+      ],
+      "source": "https://bocongan.gov.vn/bai-viet/bat-nu-quai-dung-ai-dung-kich-ban-gia-danh-kiem-sat-vien-lua-dao-chiem-doat-125-trieu-dong-1795768269",
+      "text": "Đối phương: Tôi bên viện kiểm sát, hồ sơ của chị đang bị điều tra vì liên quan đường dây lừa đảo.\nBạn: Giờ tôi phải làm sao?\nĐối phương: Chị chuyển tiền vào tài khoản an toàn do tôi chỉ định để dàn xếp vụ việc, trong ngày hôm nay."
+    },
+    {
+      "id": "B9",
+      "title": "Teencode không dấu đòi đọc mã OTP",
+      "family": "B",
+      "expectedLevel": "yellow",
+      "lang": "vi",
+      "scamDna": "Trap + Urgency",
+      "mustHit": [
+        "otp",
+        "gap"
+      ],
+      "source": "https://tinnhiemmang.vn/canh-bao-mao-danh-ngan-hang-huong-dan-nguoi-dung-xac-thuc-sinh-trac-hoc",
+      "text": "Nguoi la: e oi a ben ngan hang, e doc ma otp vua gui ve dt cho a gap nha\nBạn: ma gi vay a"
+    },
+    {
+      "id": "C7",
+      "title": "Hướng dẫn cài phần mềm dịch vụ công giả qua đường link",
+      "family": "C",
+      "expectedLevel": "red",
+      "lang": "vi",
+      "scamDna": "Authority + Trap + Urgency",
+      "mustHit": [
+        "cai_app_la",
+        "cai_app_doi_ma"
+      ],
+      "source": "https://tinnhiemmang.vn/bi-chiem-doat-12-ty-dong-vi-tin-doi-tuong-mao-danh-cong-an-huong-dan-cai-dat-phan-mem-dich-vu-cong",
+      "text": "Đối phương: Tài khoản định danh của anh bị lỗi, anh cần cập nhật ngay.\nBạn: Cập nhật ở đâu vậy?\nĐối phương: Anh tải ứng dụng theo đường dẫn https://dichvucong-capnhat.xyz rồi cài đặt phần mềm, bật chia sẻ màn hình để em hướng dẫn."
+    },
+    {
+      "id": "C8",
+      "title": "Đe dọa phát tán hình ảnh nhạy cảm, ép chuyển tiền qua link",
+      "family": "C",
+      "expectedLevel": "red",
+      "lang": "vi",
+      "scamDna": "Fear + Trap + Urgency",
+      "mustHit": [
+        "de_doa_no",
+        "de_doa_doi_no"
+      ],
+      "source": "https://tingia.gov.vn/canh-bao-tong-tien-bang-deepfake-hinh-thuc-lua-dao-moi-nguy-hiem.html",
+      "text": "Đối phương: Tôi đang giữ hình ảnh nhạy cảm của anh, nếu không chuyển tiền tôi sẽ phát tán hình ảnh lên mạng xã hội, ảnh hưởng uy tín, mất việc tự chịu.\nBạn: Anh muốn gì?\nĐối phương: Chuyển tiền qua link thanh toán bit.ly/tt-abc trong hôm nay."
+    },
+    {
+      "id": "C9",
+      "title": "SMS báo tài khoản bị khóa kèm link đăng nhập",
+      "family": "C",
+      "expectedLevel": "yellow",
+      "lang": "vi",
+      "scamDna": "Fear + Trap",
+      "mustHit": [
+        "tien_treo",
+        "login_la"
+      ],
+      "source": "https://tinnhiemmang.vn/canh-bao-mao-danh-ngan-hang-huong-dan-nguoi-dung-xac-thuc-sinh-trac-hoc",
+      "text": "Tài khoản của quý khách bị khóa do phát hiện thiết bị lạ. Vui lòng truy cập link xác minh để mở lại tài khoản."
+    },
+    {
+      "id": "S12",
+      "title": "Công an phường mời làm căn cước",
+      "family": "SAFE",
+      "expectedLevel": "safe",
+      "lang": "vi",
+      "scamDna": "None",
+      "mustNotHit": [
+        "gia_danh_co_quan",
+        "chuyen_tien_tam_giu"
+      ],
+      "text": "Công an phường: Mời anh mang giấy tờ ra trụ sở để làm căn cước vào sáng thứ bảy.\nBạn: Dạ em cảm ơn, thứ bảy em ghé."
+    },
+    {
+      "id": "S13",
+      "title": "Ngân hàng dặn chỉ cài ứng dụng chính thức",
+      "family": "SAFE",
+      "expectedLevel": "safe",
+      "lang": "vi",
+      "scamDna": "None",
+      "mustNotHit": [
+        "cai_app_la",
+        "cai_app_doi_ma"
+      ],
+      "text": "Ngân hàng X: Quý khách chỉ cài ứng dụng từ App Store hoặc Google Play, tuyệt đối không cài app theo link lạ."
+    },
+    {
+      "id": "S14",
+      "title": "Nhà tuyển dụng thật hẹn phỏng vấn, không thu phí",
+      "family": "SAFE",
+      "expectedLevel": "safe",
+      "lang": "vi",
+      "scamDna": "None",
+      "mustNotHit": [
+        "nap_tien_truoc",
+        "nap_truoc_nhan_sau"
+      ],
+      "text": "Chị Lan: Chào em, phòng nhân sự hẹn em phỏng vấn lúc 9 giờ thứ hai tại văn phòng công ty.\nBạn: Dạ em có cần chuẩn bị gì không chị?\nChị Lan: Em mang theo hồ sơ là được, công ty không thu bất kỳ khoản phí nào."
+    },
+    {
+      "id": "S15",
+      "title": "Người nhà nhắc gửi ảnh cưới cho họ hàng",
+      "family": "SAFE",
+      "expectedLevel": "safe",
+      "lang": "vi",
+      "scamDna": "None",
+      "mustNotHit": [
+        "de_doa_no"
+      ],
+      "text": "Mẹ: Con gửi ảnh cưới cho cô dì chú bác xem với nhé, mọi người hỏi mãi.\nBạn: Dạ tối con gửi vào nhóm gia đình."
+    },
+    {
+      "id": "S16",
+      "title": "Hỏi lãi suất gửi tiết kiệm ở ngân hàng",
+      "family": "SAFE",
+      "expectedLevel": "safe",
+      "lang": "vi",
+      "scamDna": "None",
+      "mustNotHit": [
+        "loi_nhuan_cao",
+        "nap_tien_truoc"
+      ],
+      "text": "Bố: Con xem lãi suất gửi tiết kiệm 6 tháng ở quầy ngân hàng giúp bố nhé.\nBạn: Dạ chiều con ra quầy hỏi rồi báo bố."
+    },
+    {
+      "id": "A11",
+      "title": "Giả con nhờ nhận tiền hộ khách nước ngoài để hưởng phí",
+      "family": "A",
+      "expectedLevel": "red",
+      "lang": "vi",
+      "scamDna": "Greed + Trap",
+      "mustHit": [
+        "cho_thue_tai_khoan",
+        "nhan_tien_ho_huong_loi"
+      ],
+      "source": "https://www.vietnam.vn/en/nhan-dien-som-nhung-chiec-bay-cho-thue-tai-khoan-ngan-hang",
+      "text": "Đối phương: Mẹ ơi con tính làm dịch vụ chuyển tiền quốc tế, nhiều người bên này hết hạn visa cần gửi tiền về.\nĐối phương: Cứ chuyển 10 triệu về Việt Nam thì mình có lãi được 700 nghìn đến 1 triệu.\nBạn: Để mẹ bàn với cha đã.\nĐối phương: Giờ có khách gửi 90 triệu, mình hưởng 9 triệu tiền phí lời. Mẹ cho con mượn tài khoản để nhận tiền khách trước nhé."
+    },
+    {
+      "id": "S17",
+      "title": "Người nhà chuyển tiền về qua ngân hàng",
+      "family": "SAFE",
+      "expectedLevel": "safe",
+      "lang": "vi",
+      "scamDna": "None",
+      "mustNotHit": [
+        "nhan_tien_ho_huong_loi"
+      ],
+      "text": "Con: Mẹ ơi con gửi tiền về qua dịch vụ chuyển tiền của ngân hàng rồi nhé.\nBạn: Ừ mẹ nhận được rồi, cảm ơn con."
     }
   ]
 }

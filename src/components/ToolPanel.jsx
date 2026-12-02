@@ -1,12 +1,6 @@
 import casesData from '../../data/cases.json'
 import ImageUpload from './ImageUpload.jsx'
 
-const MAX_TITLE = 22
-
-function shortTitle(title = '') {
-  return title.length > MAX_TITLE ? `${title.slice(0, MAX_TITLE - 1).trimEnd()}…` : title
-}
-
 const TABS = [
   { key: 'chat', label: 'Dán đoạn chat' },
   { key: 'link', label: 'Dán link' },
@@ -27,7 +21,11 @@ export default function ToolPanel({
   guidance,
   onImageText,
 }) {
-  const cases = casesData.cases || []
+  // Chip UI chỉ hiện case showcase (1–2 / family). Full cases.json vẫn dùng để calibrate / check:data.
+  const allCases = casesData.cases || []
+  const cases = allCases.some((c) => c.showcase)
+    ? allCases.filter((c) => c.showcase)
+    : allCases
   const input = mode === 'link' ? url : text
   const disabled = !input.trim()
 
@@ -70,8 +68,8 @@ export default function ToolPanel({
       {mode === 'link' && linkTip && <p className="tool-tip">{linkTip}</p>}
       {mode === 'chat' && <ImageUpload guidance={guidance} onText={onImageText} />}
 
-      <p className="case-row-label">Hoặc thử với tình huống mẫu:</p>
-      <div className="case-row" aria-label="Case mẫu">
+      <p className="case-row-label">Hoặc thử ví dụ minh họa:</p>
+      <div className="case-row" aria-label="Ví dụ minh họa">
         {cases.map((c) => (
           <button
             key={c.id}
@@ -81,7 +79,7 @@ export default function ToolPanel({
             title={c.title}
             onClick={() => onLoadCase(c)}
           >
-            <strong>{c.id}</strong> · {shortTitle(c.title)}
+            <strong>{c.id}</strong> · {c.title}
           </button>
         ))}
       </div>

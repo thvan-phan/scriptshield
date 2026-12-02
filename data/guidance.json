@@ -16,22 +16,71 @@
   },
   "families": {
     "title": "Ba nhóm kịch bản ScriptShield theo dõi",
-    "intro": "Sau khi soi, hệ thống gắn nhãn A, B hoặc C theo kiểu bẫy phổ biến nhất trong đoạn tin — không phải mã bí mật.",
+    "intro": "Sau khi soi, hệ thống gắn nhãn A, B hoặc C theo nhóm có nhiều điểm nhất trong đoạn tin.",
     "items": [
       {
         "code": "A",
-        "name": "Lợi ích tiền / uy tín",
-        "text": "Bẫy : dụ vay giúp người khác hoặc vay để “làm đẹp” điểm tín dụng rồi quét QR / chuyển lại."
+        "name": "Mồi tiền: vay hộ, chuyển nhầm, việc làm, đầu tư",
+        "text": "Dụ bằng lợi ích hoặc tình thân để bạn đứng tên vay, nhận rồi chuyển tiền hộ, hoặc nạp tiền trước để nhận việc, nhận lãi.",
+        "examples": [
+          "Nhờ vay hộ, “làm đẹp” điểm tín dụng rồi quét mã QR trả lại",
+          "Báo chuyển nhầm tiền, đòi trả sang một tài khoản khác",
+          "Việc nhẹ lương cao, đòi nộp phí hoặc nạp tiền làm nhiệm vụ",
+          "Sàn đầu tư, tiền ảo cam kết lãi cao",
+          "Người quen kể kẹt tiền, nhờ chuyển khoản gấp, hứa mai trả"
+        ],
+        "signs": [
+          "vay hộ",
+          "chuyển nhầm",
+          "quét mã QR",
+          "nhận hoa hồng",
+          "phí đào tạo",
+          "nạp vốn",
+          "cam kết lãi",
+          "chuyển khoản giúp"
+        ],
+        "rule": "Không đứng tên vay, không nhận hay chuyển tiền hộ, không nạp tiền trước để nhận việc hay nhận lãi. Nhận được tiền lạ thì báo ngân hàng xử lý."
       },
       {
         "code": "B",
-        "name": "Giả danh quyền lực",
-        "text": "Bẫy: Tự xưng ngân hàng hoặc ví điện tử, đòi đọc hay gửi mã xác thực để “giải ngân”."
+        "name": "Giả danh: ngân hàng, ví điện tử, công an",
+        "text": "Tự xưng nhân viên ngân hàng, ví điện tử hoặc cơ quan pháp luật để đòi mã xác thực, hoặc ép chuyển tiền để “xác minh”.",
+        "examples": [
+          "Nhân viên ngân hàng báo hồ sơ vay được duyệt, đòi đọc mã OTP để giải ngân",
+          "Nhân viên ví điện tử nâng hạn mức, hủy gói, đòi mã xác nhận",
+          "Tự xưng công an, kiểm sát viên, nói bạn liên quan vụ án",
+          "Ép chuyển toàn bộ tiền vào “tài khoản tạm giữ” để chứng minh trong sạch"
+        ],
+        "signs": [
+          "nhân viên ngân hàng",
+          "mã OTP",
+          "giải ngân",
+          "tôi là công an",
+          "viện kiểm sát",
+          "tài khoản tạm giữ"
+        ],
+        "rule": "Ngân hàng, ví điện tử và cơ quan pháp luật không xin mã OTP, không yêu cầu chuyển tiền vào tài khoản cá nhân. Hãy tự gọi lại số chính thức."
       },
       {
         "code": "C",
-        "name": " Tình huống khẩn gây hoảng / kênh giả",
-        "text": "Bẫy: tiền bị treo -> hoàn tiền lỗi -> gửi link lạ để đăng nhập hoặc “gỡ giao dịch”."
+        "name": "Gây hoảng rồi dẫn vào link, ứng dụng lạ",
+        "text": "Báo tiền bị treo, tài khoản bị khóa hoặc đe dọa bôi nhọ để bạn hoảng, rồi dẫn vào link, trang đăng nhập hay ứng dụng giả.",
+        "examples": [
+          "Tiền quốc tế bị treo, bấm link để “gỡ giao dịch”",
+          "Tài khoản bị khóa vì thiết bị lạ, đăng nhập lại qua link",
+          "Cài phần mềm dịch vụ công giả, bật chia sẻ màn hình",
+          "Đe dọa công khai hình ảnh, ép thanh toán qua link rút gọn"
+        ],
+        "signs": [
+          "bị treo",
+          "tài khoản bị khóa",
+          "bấm vào link",
+          "bit.ly",
+          "cài app",
+          "chia sẻ màn hình",
+          "công khai hình ảnh"
+        ],
+        "rule": "Không bấm link lạ, không đăng nhập hay cài ứng dụng theo tin nhắn. Tự mở ứng dụng chính thức để kiểm tra; bị đe dọa thì giữ bằng chứng và báo công an."
       }
     ]
   },
@@ -81,11 +130,27 @@
   "faq": [
     {
       "q": "ScriptShield có lưu đoạn chat tôi dán vào không?",
-      "a": "Không. Nội dung được phân tích ngay trên trình duyệt của bạn, không gửi đi đâu và không lưu vào bộ nhớ trình duyệt. Tải lại trang là nội dung biến mất."
+      "a": "Không. Khi bạn chỉ dán chữ và bấm Kiểm tra rủi ro, nội dung được chấm ngay trên trình duyệt, không gửi đi đâu và không lưu. Tải lại trang là nội dung biến mất."
     },
     {
       "q": "Dán link vào đây có mở trang đó không?",
-      "a": "Không. Công cụ chỉ đọc chuỗi ký tự của đường link để tìm dấu hiệu đáng ngờ, không truy cập hay tải trang. Bạn vẫn nên tránh tự bấm vào link lạ."
+      "a": "Không. Công cụ chỉ đọc chuỗi ký tự của đường link để tìm dấu hiệu đáng ngờ (tên miền lạ, link rút gọn, trang đăng nhập giả), không truy cập hay tải trang. Bạn vẫn nên tránh tự bấm vào link lạ."
+    },
+    {
+      "q": "Tải ảnh chụp tin nhắn thì dữ liệu đi đâu?",
+      "a": "Ảnh được gửi một lần tới dịch vụ đọc chữ để tách nội dung tin nhắn. Hệ thống tự ẩn các dãy số dài (số điện thoại, số tài khoản, căn cước) và không lưu ảnh. Bạn nên kiểm tra chữ đã điền rồi mới bấm Kiểm tra rủi ro."
+    },
+    {
+      "q": "Điểm rủi ro do AI chấm hay do bộ quy tắc?",
+      "a": "Điểm, nhãn A/B/C và việc nên làm do bộ quy tắc cố định quyết định. AI chỉ viết lời giải thích thêm hoặc gợi ý câu trả lời khi bạn chủ động bấm; AI không đổi điểm."
+    },
+    {
+      "q": "Nút “Viết theo AI gợi ý” có đổi kết quả soi không?",
+      "a": "Không. Nút đó chỉ soạn câu trả lời người nhắn cho tự nhiên hơn. Điểm, nhãn và ba việc nên làm phía trên giữ nguyên; bạn có thể quay lại mẫu sẵn bất cứ lúc nào."
+    },
+    {
+      "q": "Vì sao dòng “Bạn:” bị mờ và không tính điểm?",
+      "a": "Khi đoạn chat có cả lời của bạn và lời đối phương, ScriptShield chỉ chấm phía đối phương. Như vậy câu bạn đang nghi ngờ hoặc đang hỏi lại không làm tăng điểm một cách nhầm."
     },
     {
       "q": "Tôi đã lỡ đưa mã OTP thì làm gì?",
@@ -93,37 +158,37 @@
     },
     {
       "q": "Điểm rủi ro có chắc chắn là lừa đảo không?",
-      "a": "Không. Điểm chỉ cho biết đoạn tin có bao nhiêu dấu hiệu quen thuộc của kịch bản lừa đảo. Điểm thấp không có nghĩa là an toàn tuyệt đối, hãy luôn kiểm chứng qua kênh chính thức."
+      "a": "Không. Điểm chỉ cho biết đoạn tin có bao nhiêu dấu hiệu quen thuộc của kịch bản lừa đảo. Điểm thấp chưa đủ để kết luận, hãy luôn kiểm chứng qua kênh chính thức."
     },
     {
       "q": "Vì sao chỉ cảnh báo số tài khoản là chưa đủ?",
-      "a": "Tài khoản mới hoặc tài khoản mượn thường chưa có báo cáo nào. Kịch bản trong tin nhắn là thứ ít thay đổi hơn, nên kiểm tra cả hai sẽ đáng tin hơn."
-    },
-    {
-      "q": "Đây có phải ứng dụng chính thức của MoMo không?",
-      "a": "Không. Đây là bản demo cho MoMo Tech Contest 2026, không phải ứng dụng MoMo và không thay thế cảnh báo của nhà cung cấp dịch vụ."
+      "a": "Tài khoản mới hoặc tài khoản mượn thường chưa có báo cáo nào. Kịch bản trong tin nhắn là thứ ít thay đổi hơn, nên soi cả lời lẽ và yêu cầu sẽ đáng tin hơn là chỉ nhìn STK."
     },
     {
       "q": "Nhãn A, B, C trên kết quả nghĩa là gì?",
-      "a": "Đó là ba nhóm kịch bản: A — vay hộ / tăng điểm tín dụng; B — đòi OTP hoặc giả nhân viên; C — tiền treo / link đăng nhập giả. Xem thêm khối “Ba nhóm kịch bản” trên trang chủ."
+      "a": "Đó là ba nhóm kịch bản: A là mồi tiền (vay hộ, chuyển nhầm, việc làm hay đầu tư đòi nạp tiền trước); B là giả danh ngân hàng, ví điện tử hoặc công an để đòi mã hay ép chuyển tiền; C là gây hoảng rồi dẫn vào link, trang đăng nhập hoặc ứng dụng lạ. Xem trang Thủ đoạn để biết ví dụ và câu hay gặp."
+    },
+    {
+      "q": "Chậm – Gọi – Giữ là gì?",
+      "a": "Ba việc nên nhớ trước khi chuyển tiền hoặc đưa mã: chậm lại khi bị giục, gọi lại kênh chính thức bằng số bạn đã lưu sẵn, và giữ kín OTP cùng mật khẩu."
     }
   ],
   "linkCheck": {
     "note": "ScriptShield chỉ soi dấu hiệu trong chữ của đường dẫn (tên miền lạ, link rút gọn, trang đăng nhập giả). Hệ thống không mở link và không tra cơ sở dữ liệu link độc, nên điểm thấp không có nghĩa link an toàn.",
-    "tip": "Mẹo: dán cả đoạn tin nhắn chứa link ở tab “Dán đoạn chat” để soi được kịch bản đi kèm.",
-    "lookup": [
-      {
-        "label": "Tra cứu thêm tại chongluadao.vn",
-        "url": "https://chongluadao.vn"
-      }
-    ]
+    "tip": "Mẹo: dán cả đoạn tin nhắn chứa link ở tab “Dán đoạn chat” để soi được kịch bản đi kèm."
   },
   "safeWatch": "Điểm thấp chỉ có nghĩa là chưa thấy đủ dấu hiệu. Nếu người này nhờ chuyển tiền, đưa mã hoặc gửi link, hãy dán cả đoạn hội thoại và soi lại.",
   "imageCheck": {
     "title": "Tải ảnh chụp tin nhắn",
-    "hint": "Bấm để chọn hoặc kéo ảnh vào đây. JPG, PNG hoặc WebP, dưới 5 MB, một ảnh mỗi lần.",
+    "hint": "Bấm để chọn, kéo ảnh vào đây hoặc dán ảnh (Ctrl/Cmd+V). JPG, PNG hoặc WebP, dưới 5 MB, một ảnh mỗi lần.",
     "readNote": "Đã đọc chữ từ ảnh và điền vào ô phía trên. Hãy kiểm tra và sửa nếu đọc sai, rồi bấm “Kiểm tra rủi ro”.",
-    "privacy": "Ảnh chụp tin nhắn có thể chứa tên, số điện thoại hoặc số tài khoản. Hãy che các thông tin đó trước khi tải. ScriptShield không lưu ảnh. Hệ thống chỉ lấy chữ từ ảnh, việc chấm điểm do bộ quy tắc thực hiện.",
-    "unavailable": "Tính năng đọc chữ từ ảnh sắp có. Hiện tại bạn có thể dán nội dung vào ô phía trên."
+    "privacy": "Hệ thống tự ẩn các dãy số dài (số điện thoại, số tài khoản, căn cước) khi đọc chữ từ ảnh và không lưu ảnh, nên bạn không cần tự che trước khi tải. Việc chấm điểm do bộ quy tắc thực hiện.",
+    "unavailable": "Tính năng đọc chữ từ ảnh sắp có. Hiện tại bạn có thể dán nội dung vào ô phía trên.",
+    "scoreNote": "Chữ đọc từ ảnh được chấm không phân biệt dấu, để không bỏ sót khi máy đọc sai dấu. Bạn vẫn nên kiểm tra số, đường link và những từ quan trọng."
+  },
+  "explainCheck": {
+    "button": "Giải thích bằng AI",
+    "privacy": "Khi chọn, nội dung bạn đã nhập và kết quả chấm điểm được gửi tới dịch vụ AI để viết lời giải thích thêm. ScriptShield không lưu nội dung này.",
+    "note": "Lời giải thích do AI viết, có thể chưa chính xác. Điểm và hành động do bộ quy tắc quyết định."
   }
 }

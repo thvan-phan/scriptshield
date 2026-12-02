@@ -1,113 +1,167 @@
 # ScriptShield
 
-Sản phẩm demo **MoMo Tech Contest 2026** 
-Soi kịch bản lừa đảo trong chat trước khi user chuyển tiền / đưa OTP / login link lạ.
+Bài dự thi **MoMo Tech Contest 2026**, chủ đề **Chống lừa đảo**.
 
-- Chủ đề: **Chống lừa đảo** (+ Trợ lý AI)
-- Stack: **React + JavaScript (Vite)** · rule engine đọc JSON · deploy **AWS Amplify Hosting** 
-- AI LLM (Groq/Bedrock): giải thích + gợi ý, **không** thay điểm của rule engine
+ScriptShield là công cụ web giúp người dùng ví điện tử kiểm tra một đoạn tin nhắn, ảnh chụp màn hình chat hoặc đường link **trước khi** chuyển tiền, đưa mã OTP hay đăng nhập trang lạ. Thay vì chỉ tra số tài khoản nhận tiền, ScriptShield soi **kịch bản dẫn dắt** trong hội thoại: tạo gấp gáp, tự xưng nhân viên hay công an, đòi mã xác thực, dụ nhận tiền hộ, dẫn vào link lạ. *Số tài khoản sạch (không rủi ro) chưa chắc kịch bản đã sạch.*
 
-## Chạy local
+- **Dùng thử:** https://scriptshield.d3tdtv6a77fivv.amplifyapp.com — không cần tài khoản, không cần đăng nhập.
+
+- Demo dữ liệu mẫu do đội tự soạn, không có thông tin cá nhân thật.
+
+## Vai trò của AI trong sản phẩm
+
+Phần lớn tin lừa đảo đến tay người dùng dưới dạng **ảnh chụp màn hình** chat hoặc SMS, và người đang bị giục thường không có thời gian gõ lại. AI là bước biến ảnh đó thành dữ liệu để soi được, và là bước giải thích kết quả cho người dùng.
+
+| Bước | Ai làm | Vì sao |
+|---|---|---|
+| Đọc ảnh chụp tin nhắn: tìm khung chat, tách từng bong bóng, xác định ai nói (đối phương bên trái, người dùng bên phải), sửa lỗi dấu tiếng Việt | **AI** · Amazon Nova Pro, Nova Lite | Ảnh chụp có danh bạ, thanh ghim, giờ gửi, ô nhập lẫn vào; cần hiểu bố cục chứ không chỉ nhận chữ |
+| Chấm điểm 0–100, mức rủi ro, nhóm kịch bản | **Bộ quy tắc** | Mỗi điểm phải truy được về đúng câu chữ, chạy được khi mất mạng, không bịa |
+| Giải thích vì sao có kết quả đó, bằng lời dễ hiểu | **AI** · Amazon Nova Lite | Người đang hoảng cần một lời giải thích ngắn, không cần bảng điểm |
+
+AI không đổi điểm. Có các lớp kiểm tra sau model: code lọc nhiễu và gán người nói theo vị trí, tự ẩn mọi dãy từ 8 chữ số (số điện thoại, số tài khoản, căn cước), chỉ nhận bản sửa dấu nào khớp với bản gốc, và chặn câu trấn an khi kết quả là rủi ro.
+
+## Tính năng
+
+**Màn 1 · Soi**
+- Dán đoạn chat hoặc SMS, dán một đường link (chỉ soi chữ của link, không mở link), hoặc đưa ảnh chụp tin nhắn bằng cách chọn file, kéo thả hay dán Ctrl/Cmd+V.
+- Chữ đọc từ ảnh được điền vào ô nhập, có nhãn `Đối phương:` và `Bạn:`, để người dùng rà lại trước khi soi.
+- Thẻ kết quả: đồng hồ điểm, kết luận kèm việc nên làm ngay, nhóm kịch bản, dấu hiệu bắt được, đòn tâm lý bị nhắm tới, **đoạn chat tô sáng** đúng những cụm từ đã bắt, và khung AI "Vì sao có kết quả này?".
+
+**Màn 2 · Chi tiết điểm**: bảng từng tín hiệu và tổ hợp kịch bản kèm điểm cộng, thanh điểm với ngưỡng 40 và 70, radar 5 trục tâm lý.
+
+**Màn 3 · Việc nên làm**: 3 việc cần làm theo nhóm, mẫu tin từ chối có nút sao chép, các bước khẩn cấp khi đã lỡ chuyển tiền, đưa mã hoặc bấm link.
+
+**Cách chấm**: khớp từ khóa theo nguyên từ và phân biệt dấu (chữ đọc từ ảnh thì so bỏ dấu); bỏ qua câu cảnh báo như "không bao giờ yêu cầu mã OTP"; cộng thêm khi các tín hiệu đi cùng nhau thành kịch bản; chỉ chấm lời của đối phương, không chấm dòng `Bạn:`. Từ 40 điểm là Thận trọng, từ 70 là Rủi ro cao. Hệ thống không bao giờ kết luận "An toàn"; mức thấp nhất là "Chưa thấy dấu hiệu".
+
+Ba nhóm kịch bản: **A** mồi tiền (vay hộ, chuyển nhầm, việc làm hay đầu tư đòi nạp tiền trước, nhờ nhận tiền hộ); **B** giả danh ngân hàng, ví điện tử, công an để đòi mã hoặc ép chuyển tiền; **C** gây hoảng rồi dẫn vào link, trang đăng nhập hoặc ứng dụng lạ.
+
+## Cách chạy
+
+### Chạy giao diện và bộ quy tắc
+
+Cần Node.js 18 trở lên.
 
 ```bash
-cd scriptshield
 npm install
-npm run dev
+npm run dev            # mở http://localhost:5173
+npm run build          # bản build ở dist/
+npm run check:data     # 46 case mẫu phải ra đúng mức và đúng nhóm
+npm run check:engine   # 27 phép thử: chống báo nhầm, chữ đọc từ ảnh, nhãn người nói
 ```
-Mở URL Vite in ra (thường `http://localhost:5173`).
 
+Không đặt biến môi trường thì web vẫn chạy đủ 3 màn bằng bộ quy tắc; khung đọc ảnh báo "chưa kết nối" và khung AI giải thích không hiện.
 
+### Bật AI
 
-| Thành viên | Push vào |
+Kiến trúc:
+
+```
+Trình duyệt → API Gateway REST (API key, 500 lượt/ngày) → AWS Lambda → Amazon Bedrock (Nova)
+```
+
+1. **Tạo 2 hàm Lambda** (Node.js 22.x, 256 MB, timeout 30 giây, vùng `us-east-1`), mỗi hàm một file zip chứa đúng một file:
+
+   | Hàm | File, handler | Biến môi trường |
+   |---|---|---|
+   | `scriptshield-read-image` | `backend/read-image.mjs`, `read-image.handler` | `MODEL_ID=us.amazon.nova-pro-v1:0` |
+   | `scriptshield-explain` | `backend/explain.mjs`, `explain.handler` | `MODEL_ID=us.amazon.nova-lite-v1:0` |
+
+   Role của Lambda cần quyền `bedrock:InvokeModel` cho các model trên. Thư viện `@aws-sdk/client-bedrock-runtime` có sẵn trong môi trường Lambda, không cần đóng gói.
+2. **Tạo API Gateway REST** với hai đường dẫn `/read-image` và `/explain`: `POST` tích hợp Lambda proxy và bắt buộc API key; `OPTIONS` không cần key (Lambda tự trả CORS). Tạo API key và usage plan (hạn mức lượt theo ngày), rồi deploy stage `prod`.
+3. **Đặt biến cho web** trong `.env.local` (không commit; mẫu ở `.env.example`) rồi build. Vite nhúng các biến này vào bản build lúc chạy `npm run build`, nên khi deploy Amplify bằng cách tải bản build lên, phải build trên máy đã có `.env.local`:
+
+   ```
+   VITE_IMAGE_READER=api
+   VITE_READ_IMAGE_URL=https://<api-id>.execute-api.us-east-1.amazonaws.com/prod/read-image
+   VITE_EXPLAIN_URL=https://<api-id>.execute-api.us-east-1.amazonaws.com/prod/explain
+   VITE_API_KEY=<khóa usage plan>
+   ```
+
+   Biến `VITE_*` nằm trong bản build nên ai cũng xem được. Không bao giờ đặt khóa AWS ở đây. API key chỉ để áp hạn mức lượt gọi.
+
+Tùy chọn cho `scriptshield-read-image`: `FIX_TEXT=0` tắt lượt sửa dấu, `ALLOWED_ORIGIN` giới hạn tên miền gọi API, `DEBUG_RAW=1` trả kèm JSON gốc của model để gỡ lỗi (phải tắt khi chạy thật).
+
+## Công nghệ sử dụng
+
+| Lớp | Công nghệ |
 |---|---|
-| **Toán KT** | `data/cases.json`, `data/signals.json`, `data/actions.json` — xem `instruction.md` |
-| **CS** | `src/`, deploy, README kỹ thuật |
-| **Lead** | Scope, review DoD |
+| Giao diện | React 18, Vite 5, JavaScript; một file CSS dùng design token, không router, không thư viện UI |
+| Bộ quy tắc | `src/lib/rules.js` và dữ liệu JSON trong `data/`, chạy trên trình duyệt |
+| AI | Amazon Bedrock (Amazon Nova Pro, Nova Lite) gọi qua AWS Lambda (Node.js 22) và API Gateway REST |
+| Hosting | AWS Amplify Hosting |
+| Lưu trữ | Không có cơ sở dữ liệu; không lưu chat hay ảnh của người dùng |
 
-## Hiện trạng
-- 3 màn: **Soi → Chi tiết điểm → Trợ lý hành động**
-- **UI đọc dữ liệu chính thức** từ `data/*.json` (signals, cases, actions do Toán KT làm; guidance, sources đã chuyển thành chính thức)
-- Rule engine `src/lib/rules.js` chấm điểm từ `data/signals.json`, chạy offline
-- `LlmSlot` là chỗ gắn AI, hiện hiện "Giải thích bằng AI sẽ có ở giai đoạn sau"
-- `data/guidance.json` (mẫu từ chối, Chậm – Gọi – Giữ, bước khẩn cấp, FAQ), `data/sources.json` (link nguồn, cần Toán KT kiểm tra)
+## Tài sản có sẵn
 
-## Tech stack
-| Lớp | Công nghệ | Trạng thái |
+Theo Điều 12.5 và 28.1 Thể lệ. Toàn bộ mã nguồn, dữ liệu và nội dung còn lại do đội tạo trong thời gian cuộc thi (commit đầu tiên ngày 28/11/2026).
+
+| Tài sản | Nguồn | Cách dùng |
 |---|---|---|
-| Frontend | React 18 + Vite 5, JavaScript, một file CSS với design token. Không router, không thư viện UI | Đã làm |
-| Font | Be Vietnam Pro, IBM Plex Mono (Google Fonts, thẻ `<link>`) | Đã làm |
-| Logic | `src/lib/rules.js` (rule engine) + dữ liệu JSON, chạy hoàn toàn trên trình duyệt, offline được | Đã làm |
-| Dữ liệu | `data/*.json` (signals, cases, actions của Toán KT; guidance, sources) | Đã làm, còn kiểm link nguồn |
-| Hosting | **AWS Amplify Hosting**: nối Git, build `npm run build`, output `dist`, có CI/CD và SSL | Kế hoạch |
-| LLM | Amazon Bedrock gọi qua **AWS Lambda + API Gateway** (hoặc Lambda Function URL) | Kế hoạch, chưa làm |
-| Giám sát | AWS Budgets, cảnh báo chi phí | Kế hoạch |
-| Cơ sở dữ liệu | Không có. Chat người dùng không lưu | |
+| Khung dự án Vite + React | Mẫu khởi tạo chính thức của Vite (`npm create vite`), giấy phép MIT | Điểm khởi đầu của thư mục `src/`, đã thay toàn bộ nội dung |
+| Font Be Vietnam Pro, IBM Plex Mono | Google Fonts, giấy phép SIL Open Font License | Nạp qua thẻ `<link>` trong `index.html` |
+| Logo `public/logo-scriptshield.png` | đội tự thiết kế
+| Tài khoản AWS và role `hackathon-bedrock-lambda` | Do BTC cung cấp (Điều 28.2) | Chạy Lambda, API Gateway, Amazon Bedrock trong phạm vi BTC cho phép |
+| Bài cảnh báo lừa đảo công khai (16 nguồn) | Xem mục Dữ liệu | Chỉ trích tiêu đề, một câu tóm tắt và link; không sao chép nội dung |
 
-Bản MVP hiện tại không cần backend. Bedrock chỉ được thêm khi nối LLM, và luôn đi qua Lambda, không để key AWS ở frontend.
+Mục Ba nhóm kịch bản, quy tắc "Chậm – Gọi – Giữ" và các mẫu tin từ chối do đội tự đặt tên và soạn.
 
-**Gói miễn phí AWS** (theo trang AWS, cần kiểm tra lại trước khi dùng): tài khoản mới vào gói Free với 100 USD credit và có thể nhận thêm tới 100 USD, kéo dài tối đa 6 tháng hoặc đến khi hết credit. Amplify Hosting có hạn mức miễn phí hằng tháng cho build, dữ liệu ra và lưu trữ, thừa cho một SPA nhỏ. Bedrock tính theo token và dùng credit, nên cần đặt cảnh báo chi phí.
+## Thư viện mã nguồn mở
 
-## Hướng Agent nhẹ 
-Một model (Bedrock `Converse` + tool use) chạy vòng lặp ngắn, tối đa 3 vòng.
+| Thư viện | Phiên bản | Giấy phép | Dùng cho |
+|---|---|---|---|
+| react, react-dom | 18.3.1 | MIT | Giao diện |
+| vite | 5.4 | MIT | Chạy dev và build |
+| @vitejs/plugin-react | 4.7 | MIT | Biên dịch JSX |
+| @aws-sdk/client-bedrock-runtime | có sẵn trong Lambda Node.js 22 | Apache-2.0 | Lambda gọi Amazon Bedrock |
 
-```
-User → Agent
-         ├─ scoreScript   → bọc analyzeText (nguồn duy nhất cho điểm, mức, nhãn, breakdown)
-         ├─ askUser       → hỏi thêm khi thiếu thông tin (ví dụ đã đưa OTP chưa)
-         ├─ getGuidance   → đọc data/guidance.json
-         ├─ getSources    → đọc data/sources.json
-         └─ Bedrock       → viết giải thích
-       → JSON có cấu trúc → UI 3 màn hiện tại render
-```
+Bản chạy trên trình duyệt chỉ gồm react, react-dom và các gói phụ của chúng (scheduler, loose-envify, js-tokens), đều giấy phép MIT. Các gói chỉ dùng lúc build (theo `package-lock.json`) có giấy phép MIT, ISC, BSD-3-Clause (`source-map-js`), Apache-2.0 (`baseline-browser-mapping`) và CC-BY-4.0 (dữ liệu trình duyệt `caniuse-lite`).
 
-Nguyên tắc:
-- **Rule là lõi.** Agent gọi `scoreScript` bắt buộc và không được sửa điểm, mức, nhãn.
-- **Luồng cố định là dự phòng.** Agent lỗi, quá 10 giây hoặc mất mạng thì UI chạy bằng rule như hiện tại.
-- **Backend nhỏ** (Lambda hoặc API Gateway) chạy vòng lặp agent. Không để key AWS ở frontend.
-- **Chống prompt injection.** Nội dung chat là dữ liệu không đáng tin. Đầu ra agent phải qua kiểm tra schema trước khi hiển thị.
-- **Demo ổn định.** Case mẫu dùng câu hỏi thêm cố định để kết quả lặp lại được.
-- **Quyền riêng tư.** Không lưu chat. Ghi rõ khi gửi nội dung lên model.
+## Công cụ AI đã dùng
 
-Lộ trình:
-1. Nối Bedrock vào `LlmSlot` (một lần gọi, có mock để thử).
-2. Nếu còn thời gian trước hạn 03/12/2026: thêm vòng lặp agent với `askUser`.
+Theo Điều 28.4 Thể lệ.
 
+**Trong sản phẩm**
 
-## Timeline & Git
+| Công cụ | Việc |
+|---|---|
+| Amazon Bedrock · Amazon Nova Pro (`us.amazon.nova-pro-v1:0`) | Đọc ảnh chụp tin nhắn: vị trí và chữ của từng bong bóng |
+| Amazon Bedrock · Amazon Nova Lite (`us.amazon.nova-lite-v1:0`) | Sửa lỗi dấu chữ đọc từ ảnh; viết lời giải thích kết quả |
 
-Làm từ đầu → xem **`docs/timeline-git.md`** (deadline từng giai đoạn + lịch commit/push tới hạn **03/12/2026**). Bản Word: `docs/timeline-git.docx` (điền vào mục 12 đặc tả).
+**Trong quá trình làm bài**
 
-## Cấu trúc
+| Công cụ | Việc |
+|---|---|
+| Kiro (trợ lý lập trình AI) | Hỗ trợ viết và kiểm thử mã nguồn, soạn tài liệu, rà soát nguồn tham khảo |
 
-```
-scriptshield/
-  AGENTS.md       ← hướng dẫn ngắn cho AI agent / đội
-  docs/
-    spec.md       ← spec sản phẩm (input/output/family)
-    timeline-git.md ← deadline GĐ 0–11 + mốc up Git
-    prompt-bedrock.txt
-  .cursor/rules/  ← rule Cursor theo vùng (data/**, src/**)
-  data/           ← nội dung & scoring (Toán KT)
-  src/            ← React + rules.js (CS)
-  HUONG-DAN-PUSH-CHO-BAN-TOAN-KT.md
-  README.md
-```
+Đội đã rà soát toàn bộ mã nguồn, dữ liệu và nội dung do AI hỗ trợ tạo ra trước khi nộp, và chịu trách nhiệm về các nội dung này.
 
+## Dữ liệu
 
-## Khai báo dữ liệu
-Theo Điều 12.4 Thể lệ. Dữ liệu cuối cùng trong `data/` do thành viên đội (vai trò Toán KT) tự soạn. UI đọc trực tiếp `data/`. Không dùng dữ liệu của MoMo hay của doanh nghiệp khác, không dùng dữ liệu cá nhân thật.
+Theo Điều 12.4 Thể lệ. Sản phẩm **không dùng** dữ liệu cá nhân thật, dữ liệu của MoMo hay của doanh nghiệp khác.
 
 | Dữ liệu | Nguồn | Phạm vi dùng | Căn cứ |
 |---|---|---|---|
-| `data/cases.json` (8 case) | Thành viên đội tự soạn, mô phỏng thủ đoạn đã được cảnh báo công khai, không chép nguyên văn từ nguồn nào | Demo và hiệu chỉnh rule | Dữ liệu tổng hợp, ẩn danh, không có dữ liệu cá nhân thật |
-| `data/signals.json`, `data/actions.json` | Thành viên đội tự xây keyword, trọng số, hành động | Rule engine, màn hành động | Do đội tạo ra |
-| `data/guidance.json` | Thành viên đội tự viết. Quy tắc Chậm – Gọi – Giữ do đội đặt tên và soạn | Nội dung hướng dẫn, FAQ, mẫu từ chối | Do đội tạo ra |
-| `data/sources.json` | Link tới bài viết công khai (tiêu đề, một câu, link) | Mục Nguồn tham khảo | Chỉ dẫn link, không sao chép nội dung |
+| `data/cases.json` (46 case) | Đội tự soạn, mô phỏng thủ đoạn đã được cảnh báo công khai, không chép nguyên văn. Case lừa đảo bổ sung ghi link bài cảnh báo gốc ở trường `source` | Ví dụ minh họa trên giao diện, kiểm tra bộ quy tắc | Dữ liệu tự tạo, tên và số liệu là giả |
+| `data/signals.json` (21 tín hiệu, 11 tổ hợp), `data/actions.json` | Đội tự xây từ khóa, trọng số, hành động dựa trên các bài cảnh báo công khai | Bộ quy tắc, màn Việc nên làm | Do đội tạo |
+| `data/guidance.json` | Đội tự viết | Mẫu từ chối, ba nhóm kịch bản, FAQ | Do đội tạo |
+| `data/sources.json` (16 nguồn) | Bài cảnh báo công khai của Cổng thông tin Bộ Công an, Công an TP Hà Nội (qua Vietnam.vn), Trung tâm Xử lý tin giả VAFC, Tín nhiệm mạng (Trung tâm An ninh mạng Quốc gia), Hiệp hội Ngân hàng Việt Nam, dự án cộng đồng ChongLuaDao. Đã mở và đọc ngày 30/11 và 02/12/2026 | Mục Nguồn tham khảo | Thông tin công khai; chỉ ghi tiêu đề, một câu tóm tắt và link |
+| Ảnh hoặc chữ người dùng đưa vào khi dùng thử | Người dùng | Chỉ để soi tại thời điểm đó | Không lưu (xem mục Quyền riêng tư) |
 
-- Công cụ AI hỗ trợ soạn dữ liệu: **[ĐIỀN: có / không; nếu có ghi tên công cụ và phần nào]**. Đội đã rà soát nội dung trước khi nộp.
-- Nội dung chat người dùng dán chỉ được xử lý trên trình duyệt, không lưu và không gửi đi ở bản MVP này.
+## Quyền riêng tư
 
+- Chữ dán vào được chấm ngay trên trình duyệt, không gửi đi đâu.
+- Ảnh hoặc chữ chỉ được gửi tới Amazon Bedrock (trong tài khoản AWS do BTC cấp) khi người dùng bấm **Đọc chữ từ ảnh** hoặc **Giải thích bằng AI**; web ghi rõ điều này cạnh nút.
+- Khi đọc ảnh, hệ thống tự ẩn mọi dãy từ 8 chữ số trước khi chữ hiện lên ô nhập, nên người dùng không cần tự che ảnh.
+- Lambda không lưu ảnh hay chữ, và không ghi nội dung vào log, chỉ ghi số dòng đã đọc.
 
-## Ghi chú thể lệ
-- Data mẫu tự tạo, ẩn danh, khai ở mục "Khai báo dữ liệu" phía trên
-- Không lưu chat người dùng lên server ở MVP này
+## Cấu trúc thư mục
+
+```
+scriptshield/                 
+  src/                        giao diện + rules + gọi AI
+  data/                       signals, cases, actions, guidance, sources
+  backend/                    read-image.mjs, explain.mjs
+  scripts/                    check:data, check:engine
+  public/                     logo
+  .env.example                (không commit .env.local)
+```

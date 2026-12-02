@@ -24,6 +24,29 @@ export default function ImageUpload({ guidance, onText }) {
     return () => URL.revokeObjectURL(url)
   }, [file])
 
+  // Dán ảnh (Ctrl/Cmd+V) ở bất kỳ đâu trên trang, kể cả trong ô chat. Chỉ chặn khi clipboard có ảnh,
+  // dán chữ vẫn chạy bình thường. Dán xong chỉ chọn ảnh, người dùng vẫn phải bấm "Đọc chữ từ ảnh".
+  const pickRef = useRef(null)
+  const busyRef = useRef(false)
+  busyRef.current = status === 'reading'
+  useEffect(() => {
+    if (!cfg) return undefined
+    function onPaste(e) {
+      const items = [...(e.clipboardData?.items || [])]
+      const item = items.find((it) => it.kind === 'file' && it.type.startsWith('image/'))
+      if (!item) return
+      e.preventDefault()
+      if (busyRef.current) return
+      const blob = item.getAsFile()
+      if (!blob) return
+      const ext = (blob.type.split('/')[1] || 'png').replace('jpeg', 'jpg')
+      const named = new File([blob], blob.name && blob.name !== 'image.png' ? blob.name : `anh-dan.${ext}`, { type: blob.type })
+      pickRef.current?.(named)
+    }
+    document.addEventListener('paste', onPaste)
+    return () => document.removeEventListener('paste', onPaste)
+  }, [cfg])
+
   if (!cfg) return null
 
   function pick(next) {
@@ -64,6 +87,8 @@ export default function ImageUpload({ guidance, onText }) {
       setMessage(result.error)
     }
   }
+
+  pickRef.current = pick
 
   function onDrop(e) {
     e.preventDefault()
@@ -121,6 +146,7 @@ export default function ImageUpload({ guidance, onText }) {
           Chế độ thử: đây là đoạn chat mẫu, chưa phải chữ đọc từ ảnh thật.
         </p>
       )}
+      {status === 'done' && cfg.scoreNote && <p className="image-privacy">{cfg.scoreNote}</p>}
       {cfg.privacy && <p className="image-privacy">{cfg.privacy}</p>}
       {readerMode() === 'unavailable' && !file && cfg.unavailable && (
         <p className="image-privacy">{cfg.unavailable}</p>

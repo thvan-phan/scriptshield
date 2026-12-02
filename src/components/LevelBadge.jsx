@@ -9,15 +9,19 @@ function safeLevelText(score) {
 }
 
 const FAMILY_NAME = {
-  A: 'A · Vay hộ / điểm tín dụng',
-  B: 'B · OTP / giả nhân viên',
-  C: 'C · Tiền treo / link giả',
+  A: 'A · Mồi tiền / vay hộ',
+  B: 'B · Giả danh / đòi mã',
+  C: 'C · Gây hoảng / link, app lạ',
   SAFE: 'Chưa thuộc nhóm nào',
   ALL: 'Chung',
 }
 
 export function labelText(label) {
   return FAMILY_NAME[label] || label
+}
+// Chữ của mức rủi ro (dùng chung cho LevelBadge và thẻ kết quả).
+export function levelText(level, score) {
+  return LEVEL_TEXT[level] || safeLevelText(score)
 }
 
 export default function LevelBadge({ level, score, label, size = 'md' }) {

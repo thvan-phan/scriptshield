@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "reviewNote": "Đã kiểm tra ngày 30/11/2026: mọi link mở được (HTTP 200, chứng chỉ hợp lệ) và nội dung đã được đọc, khớp với phần mô tả. Mỗi mục có checkedAt. Báo cáo kiểm tra đầy đủ, gồm các nguồn đã loại và lý do: docs/kiem-tra-nguon-tham-khao.md. Trước khi nộp, mở lại từng link một lần nữa.",
+  "reviewNote": "Đã kiểm tra ngày 30/11/2026 (10 nguồn đầu) và 02/12/2026 (6 nguồn bổ sung cho tín hiệu và case mới): mọi link mở được và nội dung đã được đọc, khớp với phần mô tả. Mỗi mục có checkedAt. Báo cáo kiểm tra: docs/kiem-tra-nguon-tham-khao.md. Trước khi nộp, mở lại từng link một lần nữa.",
   "sources": [
     {
       "family": "A",
@@ -91,6 +91,60 @@
       "published": null,
       "checkedAt": "2026-11-30",
       "note": "Có tiện ích cảnh báo khi vào trang kém an toàn và mục báo cáo link. Dùng để tra cứu thêm, kết quả không thay thế kết luận của cơ quan chức năng."
+    },
+    {
+      "family": "A",
+      "title": "Công an Hà Nội cảnh báo kịch bản mượn cớ VNeID để lừa từ vụ chuyển tiền nhầm",
+      "url": "https://www.vietnam.vn/en/cong-an-ha-noi-vach-tran-kich-ban-muon-co-vneid-de-lua-dao-tu-vu-chuyen-tien-nham",
+      "publisher": "Cổng thông tin Vietnam.vn, dẫn thông báo của Công an TP Hà Nội",
+      "published": "2026-11",
+      "checkedAt": "2026-12-02",
+      "note": "Kẻ gian cố ý chuyển tiền vào tài khoản người dân rồi đòi trả sang một tài khoản thứ ba, có khi viện cớ tài khoản gốc bị khóa vì chưa gắn VNeID hoặc tự xưng nhân viên ngân hàng. Khuyến cáo: giữ nguyên khoản tiền, liên hệ ngân hàng để hoàn theo đúng thủ tục."
+    },
+    {
+      "family": "A",
+      "title": "Cảnh báo mạo danh lừa đảo tuyển dụng",
+      "url": "https://tingia.gov.vn/canh-bao-mao-danh-lua-dao-tuyen-dung.html",
+      "publisher": "Trung tâm Xử lý tin giả, thông tin xấu độc Việt Nam (VAFC)",
+      "published": "2025-01",
+      "checkedAt": "2026-12-02",
+      "note": "Mạo danh doanh nghiệp lớn đăng tin tuyển dụng việc nhẹ lương cao, rồi đòi ứng viên nộp phí đồng phục, phí đào tạo, phí bảo đảm vị trí hoặc chuyển tiền làm nhiệm vụ. Doanh nghiệp uy tín không thu phí tuyển dụng."
+    },
+    {
+      "family": "A",
+      "title": "Cảnh báo cắt ghép hình ảnh lãnh đạo để quảng cáo lừa đảo tiền ảo",
+      "url": "https://tingia.gov.vn/cuc-du-lich.html",
+      "publisher": "Trung tâm Xử lý tin giả, thông tin xấu độc Việt Nam (VAFC)",
+      "published": "2026-01",
+      "checkedAt": "2026-12-02",
+      "note": "Ghép ảnh lãnh đạo cơ quan nhà nước vào giao diện báo lớn để dụ đầu tư sàn tiền ảo, dự án siêu lợi nhuận. Lãnh đạo và cơ quan nhà nước không quảng cáo hay kêu gọi đầu tư trên mạng xã hội."
+    },
+    {
+      "family": "A",
+      "title": "Lập sàn giao dịch giả, lừa đảo hàng chục tỷ đồng của nhà đầu tư",
+      "url": "https://tingia.gov.vn/lap-san-giao-dich-gia-lua-dao-hang-chuc-ty-dong-cua-nha-dau-tu.html",
+      "publisher": "Trung tâm Xử lý tin giả, thông tin xấu độc Việt Nam (VAFC), dẫn vụ việc của Công an tỉnh Quảng Nam",
+      "published": "2024-10",
+      "checkedAt": "2026-12-02",
+      "note": "Nhóm đối tượng giả làm chuyên gia đầu tư, lập sàn giao dịch giả để lôi kéo nhà đầu tư nạp tiền rồi cho sập sàn, chiếm đoạt khoảng 20 tỷ đồng."
+    },
+    {
+      "family": "C",
+      "title": "Cảnh báo tống tiền bằng Deepfake",
+      "url": "https://tingia.gov.vn/canh-bao-tong-tien-bang-deepfake-hinh-thuc-lua-dao-moi-nguy-hiem.html",
+      "publisher": "Trung tâm Xử lý tin giả, thông tin xấu độc Việt Nam (VAFC)",
+      "published": "2024-08",
+      "checkedAt": "2026-12-02",
+      "note": "Cắt ghép hình ảnh nhạy cảm để bôi nhọ, rồi đe dọa phát tán lên mạng xã hội nếu không chuyển tiền vào ví điện tử. Khuyến cáo: không chuyển tiền, giữ bằng chứng, báo công an."
+    },
+    {
+      "family": "A",
+      "title": "Nhận diện sớm bẫy cho thuê tài khoản ngân hàng",
+      "url": "https://www.vietnam.vn/en/nhan-dien-som-nhung-chiec-bay-cho-thue-tai-khoan-ngan-hang",
+      "publisher": "Cổng thông tin Vietnam.vn, dẫn thông tin của công an và Nghị định 340/2025/NĐ-CP",
+      "published": "2026-11",
+      "checkedAt": "2026-12-02",
+      "note": "Kẻ gian dụ mở tài khoản rồi cho thuê, hoặc nhận tiền rồi chuyển tiếp để hưởng hoa hồng, dưới danh nghĩa việc nhẹ như “hỗ trợ thanh toán”. Tài khoản bị dùng cho lừa đảo và rửa tiền; cho thuê, mượn tài khoản thanh toán bị cấm và có thể bị phạt tới 200 triệu đồng."
     }
   ]
 }

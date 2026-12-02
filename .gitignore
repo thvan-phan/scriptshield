@@ -8,3 +8,10 @@ dist
 
 .cursor/
 AGENTS.md
+
+# File zip để tải lên Lambda (tạo lại từ backend/*.mjs)
+backend/*.zip
+backend/zips/
+
+scriptshield-web.zip
+scriptshield-web-new.zip

@@ -1,6 +1,5 @@
 {
-  "disclaimer": "Lưu ý quan trọng: Số tài khoản (STK) nhận tiền vẫn có thể hiển thị 'sạch' vì kẻ lừa đảo thường dùng tài khoản mượn, mua lại hoặc chưa từng bị tố giác. Đừng chỉ tin vào STK — hãy soi kỹ kịch bản hội thoại!",
-  "disclaimerEn": "Important: A 'clean' recipient bank account does NOT mean the script is safe. Scammers often use rented or mule accounts. Always verify the conversation script!",
+  "disclaimer": "Lưu ý quan trọng: Số tài khoản nhận tiền vẫn có thể hiển thị 'sạch' ( không có rủi ro ) vì kẻ lừa đảo thường dùng tài khoản mượn, mua lại hoặc chưa từng bị tố giác. Đừng chỉ tin vào STK — hãy soi kỹ kịch bản hội thoại!",
   "actions": {
     "A": [
       "Tuyệt đối không đứng tên vay tiền hộ hoặc nhận/chuyển tiền qua mã QR cho người lạ dù được hứa hẹn hoa hồng.",
@@ -21,28 +20,6 @@
       "Đoạn hội thoại hiện tại chưa phát hiện dấu hiệu lừa đảo nguy hiểm phổ biến.",
       "Vẫn nên duy trì thói quen kiểm tra đúng tên người nhận và số tiền trước khi bấm xác nhận chuyển khoản.",
       "Luôn giữ nguyên tắc không chia sẻ mật khẩu và mã OTP cho bất kỳ ai trong mọi tình huống."
-    ]
-  },
-  "actionsEn": {
-    "A": [
-      "Never take out a loan or receive/forward money via QR code for strangers, even if promised a commission.",
-      "If you received an accidental transfer, contact your bank directly to process a formal reversal instead of sending money back via a new QR/account.",
-      "Block the sender immediately and keep screenshots of the conversation as evidence."
-    ],
-    "B": [
-      "Never share OTP, 2FA verification codes, or PINs with anyone — including people claiming to be bank or e-wallet support.",
-      "Official bank and e-wallet staff will never ask you to read back an OTP over chat or phone.",
-      "If you already shared an OTP, change your password immediately in the official app and call your bank's official hotline to freeze your account."
-    ],
-    "C": [
-      "Do not click shortened URLs (bit.ly, tinyurl) or suspicious domains (.xyz, .vip, Punycode xn--) sent via messages.",
-      "Never enter passwords, seed phrases, or ID documents on websites outside the official app.",
-      "If you already logged into a fake site, disconnect from the internet, change your password from another device, and notify your bank."
-    ],
-    "SAFE": [
-      "No common scam patterns were detected in this message.",
-      "Still double-check the recipient's name and transfer amount before confirming payment.",
-      "Never share your password or OTP codes with anyone under any circumstances."
     ]
   }
 }
